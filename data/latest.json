@@ -1,735 +1,659 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-01T23:54:01.690263-08:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T23:53:27.176287-08:00",
   "will_train": true,
-  "probability": 0.7832,
-  "predicted_effort": 41.74,
+  "probability": 0.643,
+  "predicted_effort": 32.85,
   "top_contributors": [
     {
       "feature": "dow_train_rate",
       "kind": "feature",
-      "signed_contribution": 0.4282184403897573,
+      "signed_contribution": 0.4380791941308474,
       "direction": "helping",
       "phrase": "regular train rate for this day of the week",
       "plot": {
         "kind": "continuous",
-        "current_value": 0.3742,
-        "current_shap": 0.4282,
+        "current_value": 0.4,
+        "current_shap": 0.4381,
         "points": [
           {
             "feature_value": 0.0063,
-            "shap_value": -0.8816
+            "shap_value": -0.8788
           },
           {
             "feature_value": 0.1112,
-            "shap_value": -0.8831
+            "shap_value": -0.8806
           },
           {
             "feature_value": 0.1393,
-            "shap_value": -0.881
+            "shap_value": -0.879
           },
           {
             "feature_value": 0.1571,
-            "shap_value": -0.8818
+            "shap_value": -0.8795
           },
           {
-            "feature_value": 0.1676,
-            "shap_value": -0.8792
+            "feature_value": 0.1677,
+            "shap_value": -0.8773
           },
           {
-            "feature_value": 0.1805,
-            "shap_value": -0.7526
+            "feature_value": 0.1808,
+            "shap_value": -0.7235
           },
           {
-            "feature_value": 0.1934,
-            "shap_value": -0.6267
+            "feature_value": 0.1935,
+            "shap_value": -0.585
           },
           {
             "feature_value": 0.218,
-            "shap_value": -0.2811
+            "shap_value": -0.292
           },
           {
-            "feature_value": 0.2414,
-            "shap_value": -0.2442
+            "feature_value": 0.2415,
+            "shap_value": -0.2537
           },
           {
             "feature_value": 0.2507,
-            "shap_value": -0.2334
+            "shap_value": -0.2427
           },
           {
             "feature_value": 0.2601,
-            "shap_value": -0.154
+            "shap_value": -0.1712
           },
           {
-            "feature_value": 0.2688,
-            "shap_value": -0.1042
+            "feature_value": 0.269,
+            "shap_value": -0.1153
           },
           {
-            "feature_value": 0.2814,
-            "shap_value": -0.0587
+            "feature_value": 0.2818,
+            "shap_value": -0.0689
           },
           {
-            "feature_value": 0.2925,
-            "shap_value": -0.0346
+            "feature_value": 0.2928,
+            "shap_value": -0.0338
           },
           {
-            "feature_value": 0.3017,
-            "shap_value": 0.1216
+            "feature_value": 0.3019,
+            "shap_value": 0.1248
           },
           {
-            "feature_value": 0.3141,
-            "shap_value": 0.3176
+            "feature_value": 0.3144,
+            "shap_value": 0.3108
           },
           {
-            "feature_value": 0.3243,
-            "shap_value": 0.3882
+            "feature_value": 0.3245,
+            "shap_value": 0.3834
           },
           {
-            "feature_value": 0.3357,
-            "shap_value": 0.4347
+            "feature_value": 0.3359,
+            "shap_value": 0.4348
           },
           {
-            "feature_value": 0.3467,
-            "shap_value": 0.4198
+            "feature_value": 0.3469,
+            "shap_value": 0.4248
           },
           {
-            "feature_value": 0.3875,
-            "shap_value": 0.4299
+            "feature_value": 0.3879,
+            "shap_value": 0.4406
           }
         ]
       },
       "value_context": [
         {
           "feature": "dow_train_rate",
-          "current_value": 0.374,
+          "current_value": 0.4,
           "typical_value": 0.231,
-          "percentile": 0.9835,
+          "percentile": 0.9945,
           "unit": "fraction 0-1",
           "definition": "share of past days with this same weekday on which the athlete trained"
         }
       ]
     },
     {
-      "feature": "forecast_precip_probability",
-      "kind": "feature",
-      "signed_contribution": 0.2454802161847999,
-      "direction": "helping",
-      "phrase": "rain in the forecast",
-      "plot": {
-        "kind": "continuous",
-        "current_value": 0.0,
-        "current_shap": 0.2455,
-        "points": [
-          {
-            "feature_value": 0.3743,
-            "shap_value": 0.2466
-          },
-          {
-            "feature_value": 8.3333,
-            "shap_value": 0.1727
-          },
-          {
-            "feature_value": 12.5,
-            "shap_value": 0.0938
-          },
-          {
-            "feature_value": 16.6667,
-            "shap_value": 0.0474
-          },
-          {
-            "feature_value": 23.1818,
-            "shap_value": -0.129
-          },
-          {
-            "feature_value": 29.1667,
-            "shap_value": -0.2032
-          },
-          {
-            "feature_value": 35.4167,
-            "shap_value": -0.3576
-          },
-          {
-            "feature_value": 41.6667,
-            "shap_value": -0.4443
-          },
-          {
-            "feature_value": 45.8333,
-            "shap_value": -0.4757
-          },
-          {
-            "feature_value": 51.9444,
-            "shap_value": -0.506
-          },
-          {
-            "feature_value": 60.2339,
-            "shap_value": -0.605
-          },
-          {
-            "feature_value": 69.0741,
-            "shap_value": -0.6069
-          },
-          {
-            "feature_value": 77.1505,
-            "shap_value": -0.6073
-          },
-          {
-            "feature_value": 89.9621,
-            "shap_value": -0.6069
-          }
-        ]
-      },
-      "value_context": [
-        {
-          "feature": "forecast_precip_probability",
-          "current_value": 0.0,
-          "typical_value": 8.333,
-          "percentile": 0.4351,
-          "unit": "% of hours",
-          "definition": "share of tomorrow's 24 hours with any precipitation (0 = fully dry day, 100 = rain all day)"
-        }
-      ]
-    },
-    {
-      "feature": "month_train_rate",
-      "kind": "feature",
-      "signed_contribution": 0.1817502293261066,
-      "direction": "helping",
-      "phrase": "regular train rate for this month",
-      "plot": {
-        "kind": "continuous",
-        "current_value": 0.2558,
-        "current_shap": 0.1818,
-        "points": [
-          {
-            "feature_value": 0.0009,
-            "shap_value": 0.0549
-          },
-          {
-            "feature_value": 0.0448,
-            "shap_value": 0.0568
-          },
-          {
-            "feature_value": 0.0772,
-            "shap_value": 0.058
-          },
-          {
-            "feature_value": 0.1034,
-            "shap_value": 0.0583
-          },
-          {
-            "feature_value": 0.1302,
-            "shap_value": 0.0594
-          },
-          {
-            "feature_value": 0.1504,
-            "shap_value": 0.0941
-          },
-          {
-            "feature_value": 0.1857,
-            "shap_value": 0.1867
-          },
-          {
-            "feature_value": 0.2174,
-            "shap_value": 0.1932
-          },
-          {
-            "feature_value": 0.2439,
-            "shap_value": 0.1877
-          },
-          {
-            "feature_value": 0.2663,
-            "shap_value": 0.1819
-          },
-          {
-            "feature_value": 0.2961,
-            "shap_value": 0.1814
-          },
-          {
-            "feature_value": 0.3294,
-            "shap_value": 0.1624
-          },
-          {
-            "feature_value": 0.3581,
-            "shap_value": 0.1128
-          },
-          {
-            "feature_value": 0.4029,
-            "shap_value": 0.0731
-          },
-          {
-            "feature_value": 0.4348,
-            "shap_value": -0.107
-          },
-          {
-            "feature_value": 0.4565,
-            "shap_value": -0.2807
-          },
-          {
-            "feature_value": 0.4879,
-            "shap_value": -0.3251
-          },
-          {
-            "feature_value": 0.5291,
-            "shap_value": -0.326
-          },
-          {
-            "feature_value": 0.5761,
-            "shap_value": -0.329
-          },
-          {
-            "feature_value": 0.7202,
-            "shap_value": -0.3306
-          }
-        ]
-      },
-      "value_context": [
-        {
-          "feature": "month_train_rate",
-          "current_value": 0.256,
-          "typical_value": 0.233,
-          "percentile": 0.5506,
-          "unit": "fraction 0-1",
-          "definition": "share of past days in this calendar month (across years) on which the athlete trained"
-        }
-      ]
-    },
-    {
-      "feature": "mileage_chronic_28",
-      "kind": "feature",
-      "signed_contribution": 0.15725785866409236,
-      "direction": "helping",
-      "phrase": "your longer-term mileage base",
-      "plot": {
-        "kind": "continuous",
-        "current_value": 32435.241,
-        "current_shap": 0.1573,
-        "points": [
-          {
-            "feature_value": 302.7492,
-            "shap_value": -0.08
-          },
-          {
-            "feature_value": 666.1943,
-            "shap_value": -0.0799
-          },
-          {
-            "feature_value": 1625.4273,
-            "shap_value": -0.0789
-          },
-          {
-            "feature_value": 3540.8953,
-            "shap_value": -0.0796
-          },
-          {
-            "feature_value": 6497.501,
-            "shap_value": -0.0784
-          },
-          {
-            "feature_value": 8311.8136,
-            "shap_value": -0.0782
-          },
-          {
-            "feature_value": 9544.6952,
-            "shap_value": -0.0772
-          },
-          {
-            "feature_value": 10790.0059,
-            "shap_value": -0.0764
-          },
-          {
-            "feature_value": 11833.635,
-            "shap_value": -0.0771
-          },
-          {
-            "feature_value": 13094.962,
-            "shap_value": -0.0775
-          },
-          {
-            "feature_value": 14423.7217,
-            "shap_value": -0.0749
-          },
-          {
-            "feature_value": 15857.0384,
-            "shap_value": -0.0813
-          },
-          {
-            "feature_value": 17644.6943,
-            "shap_value": -0.084
-          },
-          {
-            "feature_value": 19359.3642,
-            "shap_value": -0.081
-          },
-          {
-            "feature_value": 21456.659,
-            "shap_value": -0.0409
-          },
-          {
-            "feature_value": 23491.7581,
-            "shap_value": -0.0131
-          },
-          {
-            "feature_value": 25889.4387,
-            "shap_value": 0.0274
-          },
-          {
-            "feature_value": 28250.1259,
-            "shap_value": 0.1179
-          },
-          {
-            "feature_value": 30258.4718,
-            "shap_value": 0.1469
-          },
-          {
-            "feature_value": 31661.2963,
-            "shap_value": 0.1553
-          },
-          {
-            "feature_value": 33272.7628,
-            "shap_value": 0.127
-          },
-          {
-            "feature_value": 35275.8193,
-            "shap_value": -0.0066
-          },
-          {
-            "feature_value": 38681.2503,
-            "shap_value": -0.0772
-          },
-          {
-            "feature_value": 44709.8143,
-            "shap_value": -0.0787
-          }
-        ]
-      },
-      "value_context": [
-        {
-          "feature": "mileage_chronic_28",
-          "current_value": 20.154,
-          "typical_value": 10.424,
-          "percentile": 0.8318,
-          "unit": "miles/day",
-          "definition": "28-day exponentially weighted average of daily total distance (a per-day average, not a monthly total)"
-        }
-      ]
-    },
-    {
-      "feature": "days_since_last_hard",
-      "kind": "feature",
-      "signed_contribution": 0.11345268760445519,
-      "direction": "helping",
-      "phrase": "time since your last hard effort",
-      "plot": {
-        "kind": "continuous",
-        "current_value": 3.0,
-        "current_shap": 0.1135,
-        "points": [
-          {
-            "feature_value": 0.4583,
-            "shap_value": 0.082
-          },
-          {
-            "feature_value": 2.0,
-            "shap_value": 0.0935
-          },
-          {
-            "feature_value": 3.0,
-            "shap_value": 0.116
-          },
-          {
-            "feature_value": 4.0,
-            "shap_value": 0.1162
-          },
-          {
-            "feature_value": 5.0,
-            "shap_value": 0.072
-          },
-          {
-            "feature_value": 6.0,
-            "shap_value": -0.0421
-          },
-          {
-            "feature_value": 7.0,
-            "shap_value": -0.0838
-          },
-          {
-            "feature_value": 8.0,
-            "shap_value": -0.0938
-          },
-          {
-            "feature_value": 9.0,
-            "shap_value": -0.1072
-          },
-          {
-            "feature_value": 10.4773,
-            "shap_value": -0.1247
-          },
-          {
-            "feature_value": 12.4545,
-            "shap_value": -0.1451
-          },
-          {
-            "feature_value": 14.9394,
-            "shap_value": -0.1159
-          },
-          {
-            "feature_value": 18.6,
-            "shap_value": -0.1013
-          },
-          {
-            "feature_value": 28.9444,
-            "shap_value": -0.102
-          }
-        ]
-      },
-      "value_context": [
-        {
-          "feature": "days_since_last_hard",
-          "current_value": 3.0,
-          "typical_value": 3.0,
-          "percentile": 0.5039,
-          "unit": "days",
-          "definition": "days since the last day whose Relative Effort reached the athlete's 'hard day' cutoff"
-        }
-      ]
-    },
-    {
-      "feature": "forecast_temp_high",
-      "kind": "feature",
-      "signed_contribution": -0.10578992993744717,
-      "direction": "hurting",
-      "phrase": "the temp high forecast",
-      "plot": {
-        "kind": "continuous",
-        "current_value": 8.6,
-        "current_shap": -0.1058,
-        "points": [
-          {
-            "feature_value": 3.4739,
-            "shap_value": -0.1078
-          },
-          {
-            "feature_value": 6.0756,
-            "shap_value": -0.1062
-          },
-          {
-            "feature_value": 7.2932,
-            "shap_value": -0.1062
-          },
-          {
-            "feature_value": 8.2604,
-            "shap_value": -0.1052
-          },
-          {
-            "feature_value": 9.0585,
-            "shap_value": -0.1056
-          },
-          {
-            "feature_value": 9.7848,
-            "shap_value": -0.1063
-          },
-          {
-            "feature_value": 10.4935,
-            "shap_value": -0.1146
-          },
-          {
-            "feature_value": 11.1535,
-            "shap_value": -0.1166
-          },
-          {
-            "feature_value": 11.9766,
-            "shap_value": -0.0953
-          },
-          {
-            "feature_value": 12.6826,
-            "shap_value": -0.104
-          },
-          {
-            "feature_value": 13.5714,
-            "shap_value": -0.0825
-          },
-          {
-            "feature_value": 14.3979,
-            "shap_value": -0.0169
-          },
-          {
-            "feature_value": 15.4625,
-            "shap_value": 0.1369
-          },
-          {
-            "feature_value": 16.4702,
-            "shap_value": 0.1842
-          },
-          {
-            "feature_value": 17.5022,
-            "shap_value": 0.156
-          },
-          {
-            "feature_value": 18.6195,
-            "shap_value": 0.1107
-          },
-          {
-            "feature_value": 19.6911,
-            "shap_value": 0.102
-          },
-          {
-            "feature_value": 20.5535,
-            "shap_value": 0.0961
-          },
-          {
-            "feature_value": 21.6553,
-            "shap_value": 0.0839
-          },
-          {
-            "feature_value": 22.8068,
-            "shap_value": 0.0567
-          },
-          {
-            "feature_value": 23.9721,
-            "shap_value": 0.0308
-          },
-          {
-            "feature_value": 25.6,
-            "shap_value": -0.0003
-          },
-          {
-            "feature_value": 27.4333,
-            "shap_value": -0.0003
-          },
-          {
-            "feature_value": 30.3372,
-            "shap_value": -0.0027
-          }
-        ]
-      },
-      "value_context": [
-        {
-          "feature": "forecast_temp_high",
-          "current_value": 47.48,
-          "typical_value": 58.82,
-          "percentile": 0.1709,
-          "unit": "\u00b0F",
-          "definition": "tomorrow's forecast daily high temperature"
-        }
-      ]
-    },
-    {
       "feature": "forecast_temp_high_vs_seasonal",
       "kind": "feature",
-      "signed_contribution": 0.088536873111507,
+      "signed_contribution": 0.22032102167429618,
       "direction": "helping",
       "phrase": "how the temp high compares to normal for this time of year",
       "plot": {
         "kind": "continuous",
-        "current_value": -0.0882,
-        "current_shap": 0.0885,
+        "current_value": -1.0013,
+        "current_shap": 0.2203,
         "points": [
           {
             "feature_value": -6.5099,
-            "shap_value": -0.0873
+            "shap_value": -0.0911
           },
           {
             "feature_value": -4.5058,
-            "shap_value": -0.0877
+            "shap_value": -0.0916
           },
           {
             "feature_value": -3.4973,
-            "shap_value": -0.0877
+            "shap_value": -0.0919
           },
           {
             "feature_value": -2.8609,
-            "shap_value": -0.0953
+            "shap_value": -0.0996
           },
           {
-            "feature_value": -2.4015,
-            "shap_value": -0.1094
-          },
-          {
-            "feature_value": -1.9641,
+            "feature_value": -2.3969,
             "shap_value": -0.1117
+          },
+          {
+            "feature_value": -1.9589,
+            "shap_value": -0.1142
           },
           {
             "feature_value": -1.6294,
             "shap_value": -0.1187
           },
           {
-            "feature_value": -1.3285,
-            "shap_value": 0.0155
+            "feature_value": -1.3256,
+            "shap_value": 0.0248
           },
           {
-            "feature_value": -1.0582,
-            "shap_value": 0.2178
+            "feature_value": -1.055,
+            "shap_value": 0.2155
           },
           {
-            "feature_value": -0.7114,
-            "shap_value": 0.225
+            "feature_value": -0.7071,
+            "shap_value": 0.2237
           },
           {
-            "feature_value": -0.3073,
-            "shap_value": 0.1966
+            "feature_value": -0.3026,
+            "shap_value": 0.197
           },
           {
             "feature_value": 0.0434,
-            "shap_value": 0.0651
+            "shap_value": 0.0555
           },
           {
-            "feature_value": 0.4335,
-            "shap_value": 0.0771
+            "feature_value": 0.4372,
+            "shap_value": 0.0664
           },
           {
-            "feature_value": 0.7546,
-            "shap_value": 0.0877
+            "feature_value": 0.7582,
+            "shap_value": 0.0772
           },
           {
-            "feature_value": 1.185,
-            "shap_value": 0.0613
+            "feature_value": 1.189,
+            "shap_value": 0.0524
           },
           {
-            "feature_value": 1.54,
-            "shap_value": -0.0186
+            "feature_value": 1.543,
+            "shap_value": -0.0069
           },
           {
-            "feature_value": 1.9994,
-            "shap_value": -0.0735
+            "feature_value": 1.9945,
+            "shap_value": -0.0534
           },
           {
             "feature_value": 2.4236,
-            "shap_value": -0.0842
+            "shap_value": -0.0753
           },
           {
-            "feature_value": 2.9107,
-            "shap_value": -0.074
+            "feature_value": 2.9049,
+            "shap_value": -0.0621
           },
           {
-            "feature_value": 3.3403,
-            "shap_value": -0.0635
+            "feature_value": 3.3364,
+            "shap_value": -0.058
           },
           {
             "feature_value": 3.9991,
-            "shap_value": -0.0337
+            "shap_value": -0.0318
           },
           {
             "feature_value": 4.904,
-            "shap_value": -0.025
+            "shap_value": -0.0228
           },
           {
             "feature_value": 6.0852,
-            "shap_value": -0.0252
+            "shap_value": -0.0232
           },
           {
             "feature_value": 8.7035,
-            "shap_value": -0.0249
+            "shap_value": -0.023
           }
         ]
       },
       "value_context": [
         {
           "feature": "forecast_temp_high_vs_seasonal",
-          "current_value": -0.159,
-          "typical_value": 0.432,
-          "percentile": 0.4613,
+          "current_value": -1.802,
+          "typical_value": 0.433,
+          "percentile": 0.3638,
           "unit": "\u00b0F",
           "definition": "forecast high minus the historical average high for this time of year; positive = warmer than normal"
+        }
+      ]
+    },
+    {
+      "feature": "forecast_precip_probability",
+      "kind": "feature",
+      "signed_contribution": -0.21217821604546241,
+      "direction": "hurting",
+      "phrase": "rain in the forecast",
+      "plot": {
+        "kind": "continuous",
+        "current_value": 29.1667,
+        "current_shap": -0.2122,
+        "points": [
+          {
+            "feature_value": 0.3736,
+            "shap_value": 0.254
+          },
+          {
+            "feature_value": 8.3333,
+            "shap_value": 0.1787
+          },
+          {
+            "feature_value": 12.5,
+            "shap_value": 0.1061
+          },
+          {
+            "feature_value": 16.6667,
+            "shap_value": 0.0451
+          },
+          {
+            "feature_value": 23.1818,
+            "shap_value": -0.14
+          },
+          {
+            "feature_value": 29.1667,
+            "shap_value": -0.2138
+          },
+          {
+            "feature_value": 35.4167,
+            "shap_value": -0.3762
+          },
+          {
+            "feature_value": 41.6667,
+            "shap_value": -0.4635
+          },
+          {
+            "feature_value": 45.8333,
+            "shap_value": -0.4944
+          },
+          {
+            "feature_value": 51.9444,
+            "shap_value": -0.526
+          },
+          {
+            "feature_value": 60.2339,
+            "shap_value": -0.6279
+          },
+          {
+            "feature_value": 69.0741,
+            "shap_value": -0.6293
+          },
+          {
+            "feature_value": 77.1505,
+            "shap_value": -0.6295
+          },
+          {
+            "feature_value": 89.9621,
+            "shap_value": -0.6297
+          }
+        ]
+      },
+      "value_context": [
+        {
+          "feature": "forecast_precip_probability",
+          "current_value": 29.167,
+          "typical_value": 8.333,
+          "percentile": 0.6735,
+          "unit": "% of hours",
+          "definition": "share of tomorrow's 24 hours with any precipitation (0 = fully dry day, 100 = rain all day)"
+        }
+      ]
+    },
+    {
+      "feature": "forecast_temp_low_vs_seasonal",
+      "kind": "feature",
+      "signed_contribution": -0.1940081778388482,
+      "direction": "hurting",
+      "phrase": "how the temp low compares to normal for this time of year",
+      "plot": {
+        "kind": "continuous",
+        "current_value": 2.6597,
+        "current_shap": -0.194,
+        "points": [
+          {
+            "feature_value": -5.9285,
+            "shap_value": 0.1967
+          },
+          {
+            "feature_value": -3.5104,
+            "shap_value": 0.1972
+          },
+          {
+            "feature_value": -2.7473,
+            "shap_value": 0.1972
+          },
+          {
+            "feature_value": -2.2286,
+            "shap_value": 0.2004
+          },
+          {
+            "feature_value": -1.8867,
+            "shap_value": 0.175
+          },
+          {
+            "feature_value": -1.5232,
+            "shap_value": 0.1183
+          },
+          {
+            "feature_value": -1.2048,
+            "shap_value": 0.0578
+          },
+          {
+            "feature_value": -0.9241,
+            "shap_value": 0.0863
+          },
+          {
+            "feature_value": -0.6381,
+            "shap_value": 0.0438
+          },
+          {
+            "feature_value": -0.3289,
+            "shap_value": 0.0225
+          },
+          {
+            "feature_value": -0.0597,
+            "shap_value": -0.0378
+          },
+          {
+            "feature_value": 0.1478,
+            "shap_value": -0.0273
+          },
+          {
+            "feature_value": 0.4325,
+            "shap_value": -0.0502
+          },
+          {
+            "feature_value": 0.7279,
+            "shap_value": -0.0597
+          },
+          {
+            "feature_value": 1.04,
+            "shap_value": -0.051
+          },
+          {
+            "feature_value": 1.2815,
+            "shap_value": -0.0377
+          },
+          {
+            "feature_value": 1.5408,
+            "shap_value": -0.0573
+          },
+          {
+            "feature_value": 1.8706,
+            "shap_value": -0.1664
+          },
+          {
+            "feature_value": 2.1497,
+            "shap_value": -0.1823
+          },
+          {
+            "feature_value": 2.5745,
+            "shap_value": -0.1888
+          },
+          {
+            "feature_value": 3.0656,
+            "shap_value": -0.1888
+          },
+          {
+            "feature_value": 3.5942,
+            "shap_value": -0.1716
+          },
+          {
+            "feature_value": 4.3487,
+            "shap_value": -0.1698
+          },
+          {
+            "feature_value": 6.406,
+            "shap_value": -0.1701
+          }
+        ]
+      },
+      "value_context": [
+        {
+          "feature": "forecast_temp_low_vs_seasonal",
+          "current_value": 4.787,
+          "typical_value": 0.48,
+          "percentile": 0.8181,
+          "unit": "\u00b0F",
+          "definition": "forecast low minus the historical average low for this time of year; positive = warmer than normal"
+        }
+      ]
+    },
+    {
+      "feature": "month_train_rate",
+      "kind": "feature",
+      "signed_contribution": 0.17110535105095484,
+      "direction": "helping",
+      "phrase": "regular train rate for this month",
+      "plot": {
+        "kind": "continuous",
+        "current_value": 0.2644,
+        "current_shap": 0.1711,
+        "points": [
+          {
+            "feature_value": 0.0009,
+            "shap_value": 0.052
+          },
+          {
+            "feature_value": 0.0448,
+            "shap_value": 0.0543
+          },
+          {
+            "feature_value": 0.0772,
+            "shap_value": 0.055
+          },
+          {
+            "feature_value": 0.1034,
+            "shap_value": 0.0553
+          },
+          {
+            "feature_value": 0.1304,
+            "shap_value": 0.0555
+          },
+          {
+            "feature_value": 0.1509,
+            "shap_value": 0.0983
+          },
+          {
+            "feature_value": 0.1862,
+            "shap_value": 0.1882
+          },
+          {
+            "feature_value": 0.2174,
+            "shap_value": 0.1937
+          },
+          {
+            "feature_value": 0.2439,
+            "shap_value": 0.188
+          },
+          {
+            "feature_value": 0.265,
+            "shap_value": 0.1773
+          },
+          {
+            "feature_value": 0.2946,
+            "shap_value": 0.1832
+          },
+          {
+            "feature_value": 0.3294,
+            "shap_value": 0.161
+          },
+          {
+            "feature_value": 0.3581,
+            "shap_value": 0.1026
+          },
+          {
+            "feature_value": 0.4029,
+            "shap_value": 0.0673
+          },
+          {
+            "feature_value": 0.4348,
+            "shap_value": -0.1062
+          },
+          {
+            "feature_value": 0.4565,
+            "shap_value": -0.2799
+          },
+          {
+            "feature_value": 0.4879,
+            "shap_value": -0.3305
+          },
+          {
+            "feature_value": 0.5291,
+            "shap_value": -0.3312
+          },
+          {
+            "feature_value": 0.5761,
+            "shap_value": -0.3345
+          },
+          {
+            "feature_value": 0.7202,
+            "shap_value": -0.3359
+          }
+        ]
+      },
+      "value_context": [
+        {
+          "feature": "month_train_rate",
+          "current_value": 0.264,
+          "typical_value": 0.233,
+          "percentile": 0.5629,
+          "unit": "fraction 0-1",
+          "definition": "share of past days in this calendar month (across years) on which the athlete trained"
+        }
+      ]
+    },
+    {
+      "feature": "days_since_last_hard",
+      "kind": "feature",
+      "signed_contribution": 0.12338000232112264,
+      "direction": "helping",
+      "phrase": "time since your last hard effort",
+      "plot": {
+        "kind": "continuous",
+        "current_value": 4.0,
+        "current_shap": 0.1234,
+        "points": [
+          {
+            "feature_value": 0.4583,
+            "shap_value": 0.0761
+          },
+          {
+            "feature_value": 2.0,
+            "shap_value": 0.0911
+          },
+          {
+            "feature_value": 3.0,
+            "shap_value": 0.1212
+          },
+          {
+            "feature_value": 4.0,
+            "shap_value": 0.1244
+          },
+          {
+            "feature_value": 5.0,
+            "shap_value": 0.0754
+          },
+          {
+            "feature_value": 6.0,
+            "shap_value": -0.0411
+          },
+          {
+            "feature_value": 7.0,
+            "shap_value": -0.0836
+          },
+          {
+            "feature_value": 8.0,
+            "shap_value": -0.0882
+          },
+          {
+            "feature_value": 9.0,
+            "shap_value": -0.1115
+          },
+          {
+            "feature_value": 10.4773,
+            "shap_value": -0.1282
+          },
+          {
+            "feature_value": 12.4545,
+            "shap_value": -0.1468
+          },
+          {
+            "feature_value": 14.9394,
+            "shap_value": -0.1154
+          },
+          {
+            "feature_value": 18.6,
+            "shap_value": -0.0982
+          },
+          {
+            "feature_value": 28.9444,
+            "shap_value": -0.0986
+          }
+        ]
+      },
+      "value_context": [
+        {
+          "feature": "days_since_last_hard",
+          "current_value": 4.0,
+          "typical_value": 3.0,
+          "percentile": 0.5792,
+          "unit": "days",
+          "definition": "days since the last day whose Relative Effort reached the athlete's 'hard day' cutoff"
+        }
+      ]
+    },
+    {
+      "feature": "trained_days_7",
+      "kind": "feature",
+      "signed_contribution": 0.09948672409930387,
+      "direction": "helping",
+      "phrase": "how often you've trained this past week",
+      "plot": {
+        "kind": "continuous",
+        "current_value": 5.0,
+        "current_shap": 0.0995,
+        "points": [
+          {
+            "feature_value": 0.4194,
+            "shap_value": -0.0641
+          },
+          {
+            "feature_value": 2.0,
+            "shap_value": -0.0646
+          },
+          {
+            "feature_value": 3.0,
+            "shap_value": -0.0368
+          },
+          {
+            "feature_value": 4.0,
+            "shap_value": 0.0576
+          },
+          {
+            "feature_value": 5.4444,
+            "shap_value": 0.1002
+          }
+        ]
+      },
+      "value_context": [
+        {
+          "feature": "trained_days_7",
+          "current_value": 5.0,
+          "typical_value": 2.0,
+          "percentile": 0.9587,
+          "unit": "active days",
+          "definition": "number of distinct ACTIVE DAYS in the last 7 days; NOT a workout count, several workouts on one day count once"
         }
       ]
     },
@@ -740,194 +664,270 @@
         "forecast_temp_low_vs_seasonal"
       ],
       "kind": "interaction",
-      "signed_contribution": -0.07999386942506925,
+      "signed_contribution": -0.09246301774954745,
       "direction": "hurting",
       "phrase": "interaction between regular train rate for this day of the week and how the temp low compares to normal for this time of year",
       "value_context": [
         {
           "feature": "dow_train_rate",
-          "current_value": 0.374,
+          "current_value": 0.4,
           "typical_value": 0.231,
-          "percentile": 0.9835,
+          "percentile": 0.9945,
           "unit": "fraction 0-1",
           "definition": "share of past days with this same weekday on which the athlete trained"
         },
         {
           "feature": "forecast_temp_low_vs_seasonal",
-          "current_value": 2.096,
-          "typical_value": 0.478,
-          "percentile": 0.6256,
+          "current_value": 4.787,
+          "typical_value": 0.48,
+          "percentile": 0.8181,
           "unit": "\u00b0F",
           "definition": "forecast low minus the historical average low for this time of year; positive = warmer than normal"
         }
       ]
     },
     {
+      "feature": "forecast_temp_high",
+      "kind": "feature",
+      "signed_contribution": -0.07394524466380778,
+      "direction": "hurting",
+      "phrase": "the temp high forecast",
+      "plot": {
+        "kind": "continuous",
+        "current_value": 7.6,
+        "current_shap": -0.0739,
+        "points": [
+          {
+            "feature_value": 3.4739,
+            "shap_value": -0.0756
+          },
+          {
+            "feature_value": 6.0756,
+            "shap_value": -0.0742
+          },
+          {
+            "feature_value": 7.2932,
+            "shap_value": -0.0742
+          },
+          {
+            "feature_value": 8.2604,
+            "shap_value": -0.0733
+          },
+          {
+            "feature_value": 9.0585,
+            "shap_value": -0.0741
+          },
+          {
+            "feature_value": 9.7851,
+            "shap_value": -0.0734
+          },
+          {
+            "feature_value": 10.4935,
+            "shap_value": -0.0773
+          },
+          {
+            "feature_value": 11.1535,
+            "shap_value": -0.0877
+          },
+          {
+            "feature_value": 11.9766,
+            "shap_value": -0.0763
+          },
+          {
+            "feature_value": 12.6826,
+            "shap_value": -0.0839
+          },
+          {
+            "feature_value": 13.5714,
+            "shap_value": -0.0703
+          },
+          {
+            "feature_value": 14.3244,
+            "shap_value": -0.0309
+          },
+          {
+            "feature_value": 15.3891,
+            "shap_value": 0.115
+          },
+          {
+            "feature_value": 16.4702,
+            "shap_value": 0.1696
+          },
+          {
+            "feature_value": 17.5022,
+            "shap_value": 0.1439
+          },
+          {
+            "feature_value": 18.6195,
+            "shap_value": 0.1067
+          },
+          {
+            "feature_value": 19.6911,
+            "shap_value": 0.1002
+          },
+          {
+            "feature_value": 20.5535,
+            "shap_value": 0.0846
+          },
+          {
+            "feature_value": 21.6553,
+            "shap_value": 0.0748
+          },
+          {
+            "feature_value": 22.8068,
+            "shap_value": 0.0477
+          },
+          {
+            "feature_value": 23.9721,
+            "shap_value": 0.0185
+          },
+          {
+            "feature_value": 25.6,
+            "shap_value": -0.0147
+          },
+          {
+            "feature_value": 27.4333,
+            "shap_value": -0.0148
+          },
+          {
+            "feature_value": 30.3372,
+            "shap_value": -0.0175
+          }
+        ]
+      },
+      "value_context": [
+        {
+          "feature": "forecast_temp_high",
+          "current_value": 45.68,
+          "typical_value": 58.73,
+          "percentile": 0.1175,
+          "unit": "\u00b0F",
+          "definition": "tomorrow's forecast daily high temperature"
+        }
+      ]
+    },
+    {
       "feature": "acute_load_7",
       "kind": "feature",
-      "signed_contribution": 0.05557370090478955,
+      "signed_contribution": 0.06538703759208657,
       "direction": "helping",
       "phrase": "recent training load in your legs",
       "plot": {
         "kind": "continuous",
-        "current_value": 32.9329,
-        "current_shap": 0.0556,
+        "current_value": 31.9497,
+        "current_shap": 0.0654,
         "points": [
           {
             "feature_value": 0.2768,
-            "shap_value": -0.0247
+            "shap_value": -0.0262
           },
           {
-            "feature_value": 4.4103,
-            "shap_value": -0.0244
+            "feature_value": 4.4418,
+            "shap_value": -0.0262
           },
           {
-            "feature_value": 6.9984,
-            "shap_value": -0.0244
+            "feature_value": 7.0238,
+            "shap_value": -0.0262
           },
           {
             "feature_value": 9.1927,
-            "shap_value": -0.0091
+            "shap_value": -0.0139
           },
           {
-            "feature_value": 11.3343,
-            "shap_value": -0.0156
+            "feature_value": 11.3552,
+            "shap_value": -0.0245
           },
           {
-            "feature_value": 13.2919,
-            "shap_value": -0.0188
+            "feature_value": 13.3435,
+            "shap_value": -0.0268
           },
           {
-            "feature_value": 15.4536,
-            "shap_value": -0.0186
+            "feature_value": 15.4722,
+            "shap_value": -0.0253
           },
           {
-            "feature_value": 17.2217,
-            "shap_value": -0.0184
+            "feature_value": 17.2503,
+            "shap_value": -0.0208
           },
           {
-            "feature_value": 19.4658,
+            "feature_value": 19.5092,
             "shap_value": -0.0251
           },
           {
-            "feature_value": 21.3447,
-            "shap_value": -0.0239
+            "feature_value": 21.3637,
+            "shap_value": -0.0245
           },
           {
-            "feature_value": 23.6061,
-            "shap_value": -0.0212
+            "feature_value": 23.6402,
+            "shap_value": -0.0188
           },
           {
-            "feature_value": 26.3863,
-            "shap_value": -0.0372
+            "feature_value": 26.444,
+            "shap_value": -0.0333
           },
           {
-            "feature_value": 29.1516,
-            "shap_value": 0.0275
+            "feature_value": 29.2057,
+            "shap_value": 0.0359
           },
           {
-            "feature_value": 31.8146,
-            "shap_value": 0.0563
+            "feature_value": 31.8739,
+            "shap_value": 0.0636
           },
           {
             "feature_value": 35.2988,
-            "shap_value": 0.0489
+            "shap_value": 0.0557
           },
           {
             "feature_value": 39.1673,
-            "shap_value": 0.0278
+            "shap_value": 0.0313
           },
           {
             "feature_value": 44.8855,
-            "shap_value": 0.0241
+            "shap_value": 0.0274
           },
           {
             "feature_value": 52.9078,
-            "shap_value": 0.0239
+            "shap_value": 0.0273
           },
           {
             "feature_value": 61.8213,
-            "shap_value": 0.024
+            "shap_value": 0.0275
           },
           {
             "feature_value": 86.2627,
-            "shap_value": 0.0236
+            "shap_value": 0.027
           }
         ]
       },
       "value_context": [
         {
           "feature": "acute_load_7",
-          "current_value": 32.933,
-          "typical_value": 18.521,
-          "percentile": 0.7436,
+          "current_value": 31.95,
+          "typical_value": 18.537,
+          "percentile": 0.7309,
           "unit": "effort points/day",
           "definition": "short-term training load: 7-day exponentially weighted average of daily total Strava Relative Effort (a heart-rate based score of how hard a day was)"
-        }
-      ]
-    },
-    {
-      "feature": "trained_days_7",
-      "kind": "feature",
-      "signed_contribution": 0.05354557370906818,
-      "direction": "helping",
-      "phrase": "how often you've trained this past week",
-      "plot": {
-        "kind": "continuous",
-        "current_value": 4.0,
-        "current_shap": 0.0535,
-        "points": [
-          {
-            "feature_value": 0.4194,
-            "shap_value": -0.061
-          },
-          {
-            "feature_value": 2.0,
-            "shap_value": -0.0611
-          },
-          {
-            "feature_value": 3.0,
-            "shap_value": -0.0347
-          },
-          {
-            "feature_value": 4.0,
-            "shap_value": 0.0538
-          },
-          {
-            "feature_value": 5.4444,
-            "shap_value": 0.0967
-          }
-        ]
-      },
-      "value_context": [
-        {
-          "feature": "trained_days_7",
-          "current_value": 4.0,
-          "typical_value": 2.0,
-          "percentile": 0.8925,
-          "unit": "active days",
-          "definition": "number of distinct ACTIVE DAYS in the last 7 days; NOT a workout count, several workouts on one day count once"
         }
       ]
     }
   ],
   "waterfall_labeled_features": 3,
-  "baseline_log_odds": -0.25251235732144295,
-  "baseline_probability": 0.4372,
-  "other_contribution": 0.3991,
-  "blurb": "Get your kit ready, because our crystal ball says you\u2019re actually going to train tomorrow with a 78.3% probability and a predicted effort of 41.7 relative-effort units. Shocker, I know. \n\nHere is why you\u2019ll be out there sweating instead of making excuses:\n\n*   **Weekday habit:** You actually like training on this day of the week, with a past share of 0.374. \n*   **Dry skies:** Mother Nature is cooperating with 0.0% of tomorrow's 24 hours seeing any precipitation\u2014meaning a fully dry day.\n*   **Monthly motivation:** Your historical training rate for this calendar month sits at a solid 0.256 fraction.\n*   **Solid base:** Your 28-day exponentially weighted average of daily total distance is sitting high at 20.154 miles/day.\n*   **Recovery time:** It has been exactly 3.0 days since your last hard effort.\n*   **Legs are warm:** Your 7-day exponentially weighted average of daily total Strava Relative Effort is 32.933 effort points/day.\n*   **Weekly consistency:** You've logged 4.0 distinct active days in the last 7 days.\n\nIt\u2019s not all sunshine, though. You'll be dragging yourself through a chilly forecast daily high temperature of 47.48 \u00b0F, and the low being 2.096 \u00b0F warmer than normal combined with your weekday habits tried to hold you back\u2014but clearly, you're outnumbered. Now go to bed.",
+  "baseline_log_odds": -0.24413723735236204,
+  "baseline_probability": 0.4393,
+  "other_contribution": 0.2874,
+  "blurb": "Pull on your spandex, because our crystal ball says **you\u2019re training tomorrow** with a 64.3% probability and an expected relative effort of 32.8. \n\nHere is why our model thinks you\u2019ll actually do it, despite your best impulses:\n\n* **Weekday Discipline (+0.438):** Your historical train rate for this day of the week is sitting at 0.4 fraction 0-1, proving you actually have a routine for once.\n* **Chilly Highs (+0.220):** Tomorrow's forecast high is a crisp 45.68 \u00b0F (making it -1.802 \u00b0F compared to normal for this time of year). Apparently, freezing your legs off is good for motivation.\n* **Monthly Habit (+0.171):** Your train rate for this month is 0.264 fraction 0-1, so you\u2019re accidentally consistent.\n* **Recovery Window (+0.123):** It has been 4.0 days since your last hard effort, meaning your couch hasn't completely absorbed you yet.\n* **Weekly Overachiever (+0.099):** You\u2019ve already hit 5.0 active days in the last 7 days. Slow down, turbo.\n* **Legs of Steel (+0.065):** Your acute training load is 31.95 effort points/day over the last week. \n\n**What\u2019s trying to hold you back?** \n* **Soggy Skies (-0.212):** Rain is in the forecast for 29.167 % of tomorrow's hours (fully dry is 0, all day is 100). \n* **Balmy Nights (-0.194):** The forecast low is 4.787 \u00b0F warmer than normal at this time of year. \n* **The Combo Effect (-0.092):** Your usual weekday routine mixed with that warmer-than-normal low of 4.787 \u00b0F is dampening your enthusiasm.\n* **Brrr (-0.074):** That aforementioned high of 45.68 \u00b0F is also acting as a mild deterrent.",
   "feature_summary": [
     {
       "feature": "forecast_precip_probability",
       "label": "rain in the forecast",
-      "importance": 0.0985,
-      "current_value": 0.0,
-      "current_percentile": 0.4351,
+      "importance": 0.0995,
+      "current_value": 29.1667,
+      "current_percentile": 0.6735,
       "kind": "continuous",
       "stats": {
-        "count": 1071,
-        "mean": 22.6774,
-        "std": 27.6656,
+        "count": 1072,
+        "mean": 22.6562,
+        "std": 27.6613,
         "min": 0.0,
         "p05": 0.0,
         "p25": 0.0,
@@ -943,217 +943,217 @@
         },
         {
           "x": 2.4573,
-          "density": 0.9958
+          "density": 0.9957
         },
         {
           "x": 4.9145,
-          "density": 0.9075
+          "density": 0.9072
         },
         {
           "x": 7.3718,
-          "density": 0.7682
+          "density": 0.7677
         },
         {
           "x": 9.8291,
-          "density": 0.6178
+          "density": 0.6171
         },
         {
           "x": 12.2863,
-          "density": 0.4869
+          "density": 0.4862
         },
         {
           "x": 14.7436,
-          "density": 0.3899
+          "density": 0.3891
         },
         {
           "x": 17.2009,
-          "density": 0.3269
+          "density": 0.3263
         },
         {
           "x": 19.6581,
-          "density": 0.2911
+          "density": 0.2904
         },
         {
           "x": 22.1154,
-          "density": 0.2737
+          "density": 0.2731
         },
         {
           "x": 24.5726,
-          "density": 0.2676
+          "density": 0.2671
         },
         {
           "x": 27.0299,
-          "density": 0.2673
+          "density": 0.2667
         },
         {
           "x": 29.4872,
-          "density": 0.2688
+          "density": 0.2682
         },
         {
           "x": 31.9444,
-          "density": 0.2695
+          "density": 0.2689
         },
         {
           "x": 34.4017,
-          "density": 0.2681
+          "density": 0.2675
         },
         {
           "x": 36.859,
-          "density": 0.264
+          "density": 0.2635
         },
         {
           "x": 39.3162,
-          "density": 0.2575
+          "density": 0.257
         },
         {
           "x": 41.7735,
-          "density": 0.2491
+          "density": 0.2486
         },
         {
           "x": 44.2308,
-          "density": 0.2396
+          "density": 0.2391
         },
         {
           "x": 46.688,
-          "density": 0.2301
+          "density": 0.2296
         },
         {
           "x": 49.1453,
-          "density": 0.2217
+          "density": 0.2213
         },
         {
           "x": 51.6026,
-          "density": 0.2152
+          "density": 0.2147
         },
         {
           "x": 54.0598,
-          "density": 0.2106
+          "density": 0.2101
         },
         {
           "x": 56.5171,
-          "density": 0.2071
+          "density": 0.2066
         },
         {
           "x": 58.9744,
-          "density": 0.2036
+          "density": 0.2032
         },
         {
           "x": 61.4316,
-          "density": 0.1991
+          "density": 0.1987
         },
         {
           "x": 63.8889,
-          "density": 0.1929
+          "density": 0.1925
         },
         {
           "x": 66.3462,
-          "density": 0.185
+          "density": 0.1846
         },
         {
           "x": 68.8034,
-          "density": 0.1756
+          "density": 0.1753
         },
         {
           "x": 71.2607,
-          "density": 0.1651
+          "density": 0.1648
         },
         {
           "x": 73.7179,
-          "density": 0.1539
+          "density": 0.1535
         },
         {
           "x": 76.1752,
-          "density": 0.1421
+          "density": 0.1418
         },
         {
           "x": 78.6325,
-          "density": 0.13
+          "density": 0.1298
         },
         {
           "x": 81.0897,
-          "density": 0.1178
+          "density": 0.1175
         },
         {
           "x": 83.547,
-          "density": 0.1053
+          "density": 0.1051
         },
         {
           "x": 86.0043,
-          "density": 0.093
+          "density": 0.0928
         },
         {
           "x": 88.4615,
-          "density": 0.081
+          "density": 0.0809
         },
         {
           "x": 90.9188,
-          "density": 0.0698
+          "density": 0.0697
         },
         {
           "x": 93.3761,
-          "density": 0.0595
+          "density": 0.0594
         },
         {
           "x": 95.8333,
-          "density": 0.0501
+          "density": 0.05
         }
       ]
     },
     {
       "feature": "dow_train_rate",
       "label": "regular train rate for this day of the week",
-      "importance": 0.0846,
-      "current_value": 0.3742,
-      "current_percentile": 0.9835,
+      "importance": 0.0853,
+      "current_value": 0.4,
+      "current_percentile": 0.9945,
       "kind": "continuous",
       "stats": {
-        "count": 1088,
-        "mean": 0.1998,
-        "std": 0.1206,
+        "count": 1089,
+        "mean": 0.2,
+        "std": 0.1207,
         "min": 0.0,
         "p05": 0.0,
         "p25": 0.125,
         "median": 0.2308,
-        "p75": 0.2969,
-        "p95": 0.3503,
+        "p75": 0.2971,
+        "p95": 0.3512,
         "max": 0.5
       },
       "density": [
         {
           "x": 0.0,
-          "density": 0.6527
+          "density": 0.6525
         },
         {
           "x": 0.0098,
-          "density": 0.6391
+          "density": 0.639
         },
         {
           "x": 0.0196,
-          "density": 0.5763
+          "density": 0.5762
         },
         {
           "x": 0.0295,
-          "density": 0.4831
+          "density": 0.4832
         },
         {
           "x": 0.0393,
-          "density": 0.3832
+          "density": 0.3833
         },
         {
           "x": 0.0491,
-          "density": 0.2967
+          "density": 0.2968
         },
         {
           "x": 0.0589,
-          "density": 0.236
+          "density": 0.2361
         },
         {
           "x": 0.0688,
-          "density": 0.2052
+          "density": 0.2053
         },
         {
           "x": 0.0786,
-          "density": 0.2031
+          "density": 0.2032
         },
         {
           "x": 0.0884,
@@ -1169,27 +1169,27 @@
         },
         {
           "x": 0.1179,
-          "density": 0.3955
+          "density": 0.3954
         },
         {
           "x": 0.1277,
-          "density": 0.4707
+          "density": 0.4706
         },
         {
           "x": 0.1375,
-          "density": 0.5458
+          "density": 0.5456
         },
         {
           "x": 0.1473,
-          "density": 0.6137
+          "density": 0.6135
         },
         {
-          "x": 0.1572,
-          "density": 0.6671
+          "x": 0.1571,
+          "density": 0.667
         },
         {
           "x": 0.167,
-          "density": 0.7006
+          "density": 0.7005
         },
         {
           "x": 0.1768,
@@ -1200,8 +1200,8 @@
           "density": 0.7081
         },
         {
-          "x": 0.1965,
-          "density": 0.696
+          "x": 0.1964,
+          "density": 0.6961
         },
         {
           "x": 0.2063,
@@ -1217,80 +1217,80 @@
         },
         {
           "x": 0.2357,
-          "density": 0.7776
+          "density": 0.7775
         },
         {
-          "x": 0.2456,
-          "density": 0.838
+          "x": 0.2455,
+          "density": 0.8378
         },
         {
           "x": 0.2554,
-          "density": 0.8983
+          "density": 0.8982
         },
         {
           "x": 0.2652,
-          "density": 0.9489
+          "density": 0.9488
         },
         {
           "x": 0.275,
-          "density": 0.9836
+          "density": 0.9835
         },
         {
-          "x": 0.2849,
+          "x": 0.2848,
           "density": 1.0
         },
         {
-          "x": 0.2947,
-          "density": 0.9981
+          "x": 0.2946,
+          "density": 0.9982
         },
         {
           "x": 0.3045,
-          "density": 0.978
+          "density": 0.9783
         },
         {
           "x": 0.3143,
-          "density": 0.9389
+          "density": 0.9395
         },
         {
           "x": 0.3241,
-          "density": 0.8798
+          "density": 0.8808
         },
         {
-          "x": 0.334,
-          "density": 0.8007
+          "x": 0.3339,
+          "density": 0.8023
         },
         {
           "x": 0.3438,
-          "density": 0.7041
+          "density": 0.7064
         },
         {
           "x": 0.3536,
-          "density": 0.5954
+          "density": 0.5984
         },
         {
           "x": 0.3634,
-          "density": 0.4825
+          "density": 0.4859
         },
         {
-          "x": 0.3733,
-          "density": 0.3735
+          "x": 0.3732,
+          "density": 0.3771
         },
         {
-          "x": 0.3831,
-          "density": 0.2757
+          "x": 0.383,
+          "density": 0.2791
         }
       ]
     },
     {
       "feature": "trained_days_7",
       "label": "how often you've trained this past week",
-      "importance": 0.0654,
-      "current_value": 4.0,
-      "current_percentile": 0.8925,
+      "importance": 0.0688,
+      "current_value": 5.0,
+      "current_percentile": 0.9587,
       "kind": "continuous",
       "stats": {
-        "count": 1088,
-        "mean": 2.2537,
+        "count": 1089,
+        "mean": 2.2553,
         "std": 1.7371,
         "min": 0.0,
         "p05": 0.0,
@@ -1303,7 +1303,7 @@
       "density": [
         {
           "x": 0.0,
-          "density": 0.9924
+          "density": 0.9925
         },
         {
           "x": 0.1538,
@@ -1315,43 +1315,43 @@
         },
         {
           "x": 0.4615,
-          "density": 0.8939
+          "density": 0.8938
         },
         {
           "x": 0.6154,
-          "density": 0.8523
+          "density": 0.8522
         },
         {
           "x": 0.7692,
-          "density": 0.8365
+          "density": 0.8364
         },
         {
           "x": 0.9231,
-          "density": 0.8334
+          "density": 0.8333
         },
         {
           "x": 1.0769,
-          "density": 0.8271
+          "density": 0.827
         },
         {
           "x": 1.2308,
-          "density": 0.8165
-        },
-        {
-          "x": 1.3846,
           "density": 0.8164
         },
         {
+          "x": 1.3846,
+          "density": 0.8163
+        },
+        {
           "x": 1.5385,
-          "density": 0.8418
+          "density": 0.8417
         },
         {
           "x": 1.6923,
-          "density": 0.891
+          "density": 0.8909
         },
         {
           "x": 1.8462,
-          "density": 0.9426
+          "density": 0.9425
         },
         {
           "x": 2.0,
@@ -1363,15 +1363,15 @@
         },
         {
           "x": 2.3077,
-          "density": 0.9346
+          "density": 0.9345
         },
         {
           "x": 2.4615,
-          "density": 0.913
+          "density": 0.9129
         },
         {
           "x": 2.6154,
-          "density": 0.9161
+          "density": 0.916
         },
         {
           "x": 2.7692,
@@ -1379,67 +1379,67 @@
         },
         {
           "x": 2.9231,
-          "density": 0.9526
+          "density": 0.9528
         },
         {
           "x": 3.0769,
-          "density": 0.9371
+          "density": 0.9376
         },
         {
           "x": 3.2308,
-          "density": 0.8881
+          "density": 0.889
         },
         {
           "x": 3.3846,
-          "density": 0.8251
+          "density": 0.8266
         },
         {
           "x": 3.5385,
-          "density": 0.7735
+          "density": 0.7757
         },
         {
           "x": 3.6923,
-          "density": 0.7448
+          "density": 0.7479
         },
         {
           "x": 3.8462,
-          "density": 0.729
+          "density": 0.7328
         },
         {
           "x": 4.0,
-          "density": 0.7044
+          "density": 0.7084
         },
         {
           "x": 4.1538,
-          "density": 0.6557
+          "density": 0.6594
         },
         {
           "x": 4.3077,
-          "density": 0.5851
+          "density": 0.5882
         },
         {
           "x": 4.4615,
-          "density": 0.5094
+          "density": 0.5117
         },
         {
           "x": 4.6154,
-          "density": 0.446
+          "density": 0.4476
         },
         {
           "x": 4.7692,
-          "density": 0.4014
+          "density": 0.4023
         },
         {
           "x": 4.9231,
-          "density": 0.3693
+          "density": 0.3698
         },
         {
           "x": 5.0769,
-          "density": 0.3388
+          "density": 0.339
         },
         {
           "x": 5.2308,
-          "density": 0.304
+          "density": 0.3041
         },
         {
           "x": 5.3846,
@@ -1464,28 +1464,392 @@
       ]
     },
     {
-      "feature": "month_train_rate",
-      "label": "regular train rate for this month",
-      "importance": 0.0639,
-      "current_value": 0.2558,
-      "current_percentile": 0.5506,
+      "feature": "chronic_load_28",
+      "label": "longer-term fitness base",
+      "importance": 0.063,
+      "current_value": 26.3936,
+      "current_percentile": 0.5987,
       "kind": "continuous",
       "stats": {
-        "count": 1088,
+        "count": 1089,
+        "mean": 22.7716,
+        "std": 15.4841,
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 12.7867,
+        "median": 23.3414,
+        "p75": 32.3144,
+        "p95": 49.0786,
+        "max": 78.3357
+      },
+      "density": [
+        {
+          "x": 0.0,
+          "density": 0.6769
+        },
+        {
+          "x": 1.6136,
+          "density": 0.6484
+        },
+        {
+          "x": 3.2271,
+          "density": 0.5575
+        },
+        {
+          "x": 4.8407,
+          "density": 0.4604
+        },
+        {
+          "x": 6.4543,
+          "density": 0.409
+        },
+        {
+          "x": 8.0678,
+          "density": 0.4264
+        },
+        {
+          "x": 9.6814,
+          "density": 0.5034
+        },
+        {
+          "x": 11.295,
+          "density": 0.6109
+        },
+        {
+          "x": 12.9085,
+          "density": 0.7158
+        },
+        {
+          "x": 14.5221,
+          "density": 0.7949
+        },
+        {
+          "x": 16.1357,
+          "density": 0.8424
+        },
+        {
+          "x": 17.7492,
+          "density": 0.8688
+        },
+        {
+          "x": 19.3628,
+          "density": 0.8913
+        },
+        {
+          "x": 20.9764,
+          "density": 0.9217
+        },
+        {
+          "x": 22.5899,
+          "density": 0.9586
+        },
+        {
+          "x": 24.2035,
+          "density": 0.9897
+        },
+        {
+          "x": 25.8171,
+          "density": 1.0
+        },
+        {
+          "x": 27.4306,
+          "density": 0.9812
+        },
+        {
+          "x": 29.0442,
+          "density": 0.9347
+        },
+        {
+          "x": 30.6577,
+          "density": 0.8686
+        },
+        {
+          "x": 32.2713,
+          "density": 0.7928
+        },
+        {
+          "x": 33.8849,
+          "density": 0.7154
+        },
+        {
+          "x": 35.4984,
+          "density": 0.6415
+        },
+        {
+          "x": 37.112,
+          "density": 0.5735
+        },
+        {
+          "x": 38.7256,
+          "density": 0.5119
+        },
+        {
+          "x": 40.3391,
+          "density": 0.4561
+        },
+        {
+          "x": 41.9527,
+          "density": 0.4058
+        },
+        {
+          "x": 43.5663,
+          "density": 0.3606
+        },
+        {
+          "x": 45.1798,
+          "density": 0.3195
+        },
+        {
+          "x": 46.7934,
+          "density": 0.281
+        },
+        {
+          "x": 48.407,
+          "density": 0.2437
+        },
+        {
+          "x": 50.0205,
+          "density": 0.2075
+        },
+        {
+          "x": 51.6341,
+          "density": 0.1739
+        },
+        {
+          "x": 53.2477,
+          "density": 0.1449
+        },
+        {
+          "x": 54.8612,
+          "density": 0.1217
+        },
+        {
+          "x": 56.4748,
+          "density": 0.104
+        },
+        {
+          "x": 58.0884,
+          "density": 0.0906
+        },
+        {
+          "x": 59.7019,
+          "density": 0.0797
+        },
+        {
+          "x": 61.3155,
+          "density": 0.0699
+        },
+        {
+          "x": 62.9291,
+          "density": 0.0603
+        }
+      ]
+    },
+    {
+      "feature": "mileage_chronic_28",
+      "label": "your longer-term mileage base",
+      "importance": 0.063,
+      "current_value": 34325.2657,
+      "current_percentile": 0.8788,
+      "kind": "continuous",
+      "stats": {
+        "count": 1089,
+        "mean": 18618.5892,
+        "std": 12522.0153,
+        "min": 137.2936,
+        "p05": 472.8894,
+        "p25": 9000.7409,
+        "median": 16775.5747,
+        "p75": 29332.3536,
+        "p95": 40041.7438,
+        "max": 55707.7741
+      },
+      "density": [
+        {
+          "x": 253.7959,
+          "density": 0.6225
+        },
+        {
+          "x": 1430.3458,
+          "density": 0.6958
+        },
+        {
+          "x": 2606.8957,
+          "density": 0.7285
+        },
+        {
+          "x": 3783.4456,
+          "density": 0.737
+        },
+        {
+          "x": 4959.9956,
+          "density": 0.7455
+        },
+        {
+          "x": 6136.5455,
+          "density": 0.7727
+        },
+        {
+          "x": 7313.0954,
+          "density": 0.8228
+        },
+        {
+          "x": 8489.6453,
+          "density": 0.8862
+        },
+        {
+          "x": 9666.1952,
+          "density": 0.946
+        },
+        {
+          "x": 10842.7452,
+          "density": 0.9867
+        },
+        {
+          "x": 12019.2951,
+          "density": 1.0
+        },
+        {
+          "x": 13195.845,
+          "density": 0.9856
+        },
+        {
+          "x": 14372.3949,
+          "density": 0.9496
+        },
+        {
+          "x": 15548.9449,
+          "density": 0.9009
+        },
+        {
+          "x": 16725.4948,
+          "density": 0.8477
+        },
+        {
+          "x": 17902.0447,
+          "density": 0.7961
+        },
+        {
+          "x": 19078.5946,
+          "density": 0.7496
+        },
+        {
+          "x": 20255.1446,
+          "density": 0.7093
+        },
+        {
+          "x": 21431.6945,
+          "density": 0.6757
+        },
+        {
+          "x": 22608.2444,
+          "density": 0.6497
+        },
+        {
+          "x": 23784.7943,
+          "density": 0.6331
+        },
+        {
+          "x": 24961.3443,
+          "density": 0.6281
+        },
+        {
+          "x": 26137.8942,
+          "density": 0.6363
+        },
+        {
+          "x": 27314.4441,
+          "density": 0.6564
+        },
+        {
+          "x": 28490.994,
+          "density": 0.6836
+        },
+        {
+          "x": 29667.544,
+          "density": 0.7088
+        },
+        {
+          "x": 30844.0939,
+          "density": 0.7217
+        },
+        {
+          "x": 32020.6438,
+          "density": 0.7132
+        },
+        {
+          "x": 33197.1937,
+          "density": 0.6795
+        },
+        {
+          "x": 34373.7437,
+          "density": 0.6232
+        },
+        {
+          "x": 35550.2936,
+          "density": 0.5525
+        },
+        {
+          "x": 36726.8435,
+          "density": 0.4776
+        },
+        {
+          "x": 37903.3934,
+          "density": 0.4079
+        },
+        {
+          "x": 39079.9434,
+          "density": 0.3486
+        },
+        {
+          "x": 40256.4933,
+          "density": 0.3008
+        },
+        {
+          "x": 41433.0432,
+          "density": 0.2616
+        },
+        {
+          "x": 42609.5931,
+          "density": 0.2272
+        },
+        {
+          "x": 43786.1431,
+          "density": 0.1942
+        },
+        {
+          "x": 44962.693,
+          "density": 0.1613
+        },
+        {
+          "x": 46139.2429,
+          "density": 0.1291
+        }
+      ]
+    },
+    {
+      "feature": "month_train_rate",
+      "label": "regular train rate for this month",
+      "importance": 0.0619,
+      "current_value": 0.2644,
+      "current_percentile": 0.5629,
+      "kind": "continuous",
+      "stats": {
+        "count": 1089,
         "mean": 0.2501,
-        "std": 0.2082,
+        "std": 0.2081,
         "min": 0.0,
         "p05": 0.0,
         "p25": 0.0588,
         "median": 0.2333,
-        "p75": 0.4273,
+        "p75": 0.4268,
         "p95": 0.6,
         "max": 1.0
       },
       "density": [
         {
           "x": 0.0,
-          "density": 0.9488
+          "density": 0.9489
         },
         {
           "x": 0.0193,
@@ -1493,715 +1857,169 @@
         },
         {
           "x": 0.0386,
-          "density": 0.9852
+          "density": 0.9851
         },
         {
-          "x": 0.058,
-          "density": 0.9312
+          "x": 0.0579,
+          "density": 0.931
         },
         {
           "x": 0.0773,
-          "density": 0.8687
+          "density": 0.8684
         },
         {
           "x": 0.0966,
-          "density": 0.8173
+          "density": 0.817
         },
         {
           "x": 0.1159,
-          "density": 0.7821
+          "density": 0.782
         },
         {
-          "x": 0.1353,
-          "density": 0.7592
+          "x": 0.1352,
+          "density": 0.7593
         },
         {
-          "x": 0.1546,
-          "density": 0.7435
+          "x": 0.1545,
+          "density": 0.7438
         },
         {
-          "x": 0.1739,
-          "density": 0.7327
+          "x": 0.1738,
+          "density": 0.7335
         },
         {
           "x": 0.1932,
-          "density": 0.7266
-        },
-        {
-          "x": 0.2126,
-          "density": 0.7243
-        },
-        {
-          "x": 0.2319,
-          "density": 0.7223
-        },
-        {
-          "x": 0.2512,
-          "density": 0.7163
-        },
-        {
-          "x": 0.2705,
-          "density": 0.7033
-        },
-        {
-          "x": 0.2899,
-          "density": 0.6832
-        },
-        {
-          "x": 0.3092,
-          "density": 0.6589
-        },
-        {
-          "x": 0.3285,
-          "density": 0.6349
-        },
-        {
-          "x": 0.3478,
-          "density": 0.6161
-        },
-        {
-          "x": 0.3671,
-          "density": 0.6067
-        },
-        {
-          "x": 0.3865,
-          "density": 0.6086
-        },
-        {
-          "x": 0.4058,
-          "density": 0.6193
-        },
-        {
-          "x": 0.4251,
-          "density": 0.6315
-        },
-        {
-          "x": 0.4444,
-          "density": 0.6357
-        },
-        {
-          "x": 0.4638,
-          "density": 0.6244
-        },
-        {
-          "x": 0.4831,
-          "density": 0.5957
-        },
-        {
-          "x": 0.5024,
-          "density": 0.553
-        },
-        {
-          "x": 0.5217,
-          "density": 0.5026
-        },
-        {
-          "x": 0.5411,
-          "density": 0.45
-        },
-        {
-          "x": 0.5604,
-          "density": 0.3983
-        },
-        {
-          "x": 0.5797,
-          "density": 0.3482
-        },
-        {
-          "x": 0.599,
-          "density": 0.2993
-        },
-        {
-          "x": 0.6183,
-          "density": 0.2511
-        },
-        {
-          "x": 0.6377,
-          "density": 0.2042
-        },
-        {
-          "x": 0.657,
-          "density": 0.1599
-        },
-        {
-          "x": 0.6763,
-          "density": 0.1202
-        },
-        {
-          "x": 0.6956,
-          "density": 0.0869
-        },
-        {
-          "x": 0.715,
-          "density": 0.0607
-        },
-        {
-          "x": 0.7343,
-          "density": 0.0416
-        },
-        {
-          "x": 0.7536,
-          "density": 0.0284
-        }
-      ]
-    },
-    {
-      "feature": "mileage_chronic_28",
-      "label": "your longer-term mileage base",
-      "importance": 0.0632,
-      "current_value": 32435.241,
-      "current_percentile": 0.8318,
-      "kind": "continuous",
-      "stats": {
-        "count": 1088,
-        "mean": 18605.89,
-        "std": 12520.7562,
-        "min": 137.2936,
-        "p05": 472.703,
-        "p25": 8999.148,
-        "median": 16775.4277,
-        "p75": 29325.5323,
-        "p95": 40046.6484,
-        "max": 55707.7741
-      },
-      "density": [
-        {
-          "x": 253.795,
-          "density": 0.6225
-        },
-        {
-          "x": 1430.374,
-          "density": 0.6958
-        },
-        {
-          "x": 2606.9529,
-          "density": 0.7285
-        },
-        {
-          "x": 3783.5319,
-          "density": 0.737
-        },
-        {
-          "x": 4960.1109,
-          "density": 0.7455
-        },
-        {
-          "x": 6136.6898,
-          "density": 0.7727
-        },
-        {
-          "x": 7313.2688,
-          "density": 0.8229
-        },
-        {
-          "x": 8489.8477,
-          "density": 0.8862
-        },
-        {
-          "x": 9666.4267,
-          "density": 0.946
-        },
-        {
-          "x": 10843.0057,
-          "density": 0.9867
-        },
-        {
-          "x": 12019.5846,
-          "density": 1.0
-        },
-        {
-          "x": 13196.1636,
-          "density": 0.9856
-        },
-        {
-          "x": 14372.7426,
-          "density": 0.9496
-        },
-        {
-          "x": 15549.3215,
-          "density": 0.9009
-        },
-        {
-          "x": 16725.9005,
-          "density": 0.8477
-        },
-        {
-          "x": 17902.4794,
-          "density": 0.7961
-        },
-        {
-          "x": 19079.0584,
-          "density": 0.7496
-        },
-        {
-          "x": 20255.6374,
-          "density": 0.7093
-        },
-        {
-          "x": 21432.2163,
-          "density": 0.6757
-        },
-        {
-          "x": 22608.7953,
-          "density": 0.6497
-        },
-        {
-          "x": 23785.3743,
-          "density": 0.633
-        },
-        {
-          "x": 24961.9532,
-          "density": 0.6279
-        },
-        {
-          "x": 26138.5322,
-          "density": 0.6357
-        },
-        {
-          "x": 27315.1111,
-          "density": 0.6554
-        },
-        {
-          "x": 28491.6901,
-          "density": 0.6818
-        },
-        {
-          "x": 29668.2691,
-          "density": 0.7063
-        },
-        {
-          "x": 30844.848,
-          "density": 0.7184
-        },
-        {
-          "x": 32021.427,
-          "density": 0.7095
-        },
-        {
-          "x": 33198.006,
-          "density": 0.6759
-        },
-        {
-          "x": 34374.5849,
-          "density": 0.6201
-        },
-        {
-          "x": 35551.1639,
-          "density": 0.5501
-        },
-        {
-          "x": 36727.7428,
-          "density": 0.476
-        },
-        {
-          "x": 37904.3218,
-          "density": 0.4069
-        },
-        {
-          "x": 39080.9008,
-          "density": 0.3481
-        },
-        {
-          "x": 40257.4797,
-          "density": 0.3005
-        },
-        {
-          "x": 41434.0587,
-          "density": 0.2615
-        },
-        {
-          "x": 42610.6377,
-          "density": 0.2272
-        },
-        {
-          "x": 43787.2166,
-          "density": 0.1942
-        },
-        {
-          "x": 44963.7956,
-          "density": 0.1612
-        },
-        {
-          "x": 46140.3745,
-          "density": 0.1291
-        }
-      ]
-    },
-    {
-      "feature": "chronic_load_28",
-      "label": "longer-term fitness base",
-      "importance": 0.0629,
-      "current_value": 26.2005,
-      "current_percentile": 0.5947,
-      "kind": "continuous",
-      "stats": {
-        "count": 1088,
-        "mean": 22.7685,
-        "std": 15.4908,
-        "min": 0.0,
-        "p05": 0.0,
-        "p25": 12.785,
-        "median": 23.3229,
-        "p75": 32.3313,
-        "p95": 49.0848,
-        "max": 78.3357
-      },
-      "density": [
-        {
-          "x": 0.0,
-          "density": 0.6789
-        },
-        {
-          "x": 1.6136,
-          "density": 0.6504
-        },
-        {
-          "x": 3.2272,
-          "density": 0.5594
-        },
-        {
-          "x": 4.8409,
-          "density": 0.4622
-        },
-        {
-          "x": 6.4545,
-          "density": 0.4107
-        },
-        {
-          "x": 8.0681,
-          "density": 0.4281
-        },
-        {
-          "x": 9.6817,
-          "density": 0.5053
-        },
-        {
-          "x": 11.2953,
-          "density": 0.6131
-        },
-        {
-          "x": 12.909,
-          "density": 0.7183
-        },
-        {
-          "x": 14.5226,
-          "density": 0.7976
-        },
-        {
-          "x": 16.1362,
-          "density": 0.8451
-        },
-        {
-          "x": 17.7498,
-          "density": 0.8714
-        },
-        {
-          "x": 19.3634,
-          "density": 0.8936
-        },
-        {
-          "x": 20.9771,
-          "density": 0.9235
-        },
-        {
-          "x": 22.5907,
-          "density": 0.9597
-        },
-        {
-          "x": 24.2043,
-          "density": 0.9901
-        },
-        {
-          "x": 25.8179,
-          "density": 1.0
-        },
-        {
-          "x": 27.4315,
-          "density": 0.9813
-        },
-        {
-          "x": 29.0452,
-          "density": 0.9352
-        },
-        {
-          "x": 30.6588,
-          "density": 0.8697
-        },
-        {
-          "x": 32.2724,
-          "density": 0.7944
-        },
-        {
-          "x": 33.886,
-          "density": 0.7173
-        },
-        {
-          "x": 35.4996,
-          "density": 0.6435
-        },
-        {
-          "x": 37.1133,
-          "density": 0.5754
-        },
-        {
-          "x": 38.7269,
-          "density": 0.5136
-        },
-        {
-          "x": 40.3405,
-          "density": 0.4577
-        },
-        {
-          "x": 41.9541,
-          "density": 0.4072
-        },
-        {
-          "x": 43.5677,
-          "density": 0.3618
-        },
-        {
-          "x": 45.1814,
-          "density": 0.3206
-        },
-        {
-          "x": 46.795,
-          "density": 0.282
-        },
-        {
-          "x": 48.4086,
-          "density": 0.2445
-        },
-        {
-          "x": 50.0222,
-          "density": 0.2082
-        },
-        {
-          "x": 51.6358,
-          "density": 0.1745
-        },
-        {
-          "x": 53.2495,
-          "density": 0.1454
-        },
-        {
-          "x": 54.8631,
-          "density": 0.1221
-        },
-        {
-          "x": 56.4767,
-          "density": 0.1044
-        },
-        {
-          "x": 58.0903,
-          "density": 0.0909
-        },
-        {
-          "x": 59.7039,
-          "density": 0.08
-        },
-        {
-          "x": 61.3176,
-          "density": 0.0701
-        },
-        {
-          "x": 62.9312,
-          "density": 0.0605
-        }
-      ]
-    },
-    {
-      "feature": "forecast_temp_high",
-      "label": "the temp high forecast",
-      "importance": 0.0629,
-      "current_value": 8.6,
-      "current_percentile": 0.1709,
-      "kind": "continuous",
-      "stats": {
-        "count": 1071,
-        "mean": 15.7116,
-        "std": 7.0421,
-        "min": -3.8,
-        "p05": 5.7,
-        "p25": 10.1,
-        "median": 14.9,
-        "p75": 21.05,
-        "p95": 27.9,
-        "max": 34.5
-      },
-      "density": [
-        {
-          "x": 2.41,
-          "density": 0.1354
-        },
-        {
-          "x": 3.1336,
-          "density": 0.1883
-        },
-        {
-          "x": 3.8572,
-          "density": 0.2567
-        },
-        {
-          "x": 4.5808,
-          "density": 0.3406
-        },
-        {
-          "x": 5.3044,
-          "density": 0.4371
-        },
-        {
-          "x": 6.0279,
-          "density": 0.5408
-        },
-        {
-          "x": 6.7515,
-          "density": 0.646
-        },
-        {
-          "x": 7.4751,
-          "density": 0.7467
-        },
-        {
-          "x": 8.1987,
-          "density": 0.8372
-        },
-        {
-          "x": 8.9223,
-          "density": 0.9119
-        },
-        {
-          "x": 9.6459,
-          "density": 0.9655
-        },
-        {
-          "x": 10.3695,
-          "density": 0.995
-        },
-        {
-          "x": 11.0931,
-          "density": 1.0
-        },
-        {
-          "x": 11.8167,
-          "density": 0.9833
-        },
-        {
-          "x": 12.5403,
-          "density": 0.95
-        },
-        {
-          "x": 13.2638,
-          "density": 0.9071
-        },
-        {
-          "x": 13.9874,
-          "density": 0.8616
-        },
-        {
-          "x": 14.711,
-          "density": 0.8196
-        },
-        {
-          "x": 15.4346,
-          "density": 0.7853
-        },
-        {
-          "x": 16.1582,
-          "density": 0.7599
-        },
-        {
-          "x": 16.8818,
-          "density": 0.7427
-        },
-        {
-          "x": 17.6054,
-          "density": 0.7326
-        },
-        {
-          "x": 18.329,
           "density": 0.728
         },
         {
-          "x": 19.0526,
-          "density": 0.7268
+          "x": 0.2125,
+          "density": 0.7264
         },
         {
-          "x": 19.7762,
-          "density": 0.7249
+          "x": 0.2318,
+          "density": 0.7251
         },
         {
-          "x": 20.4997,
-          "density": 0.7175
+          "x": 0.2511,
+          "density": 0.7194
         },
         {
-          "x": 21.2233,
-          "density": 0.701
+          "x": 0.2704,
+          "density": 0.7063
         },
         {
-          "x": 21.9469,
-          "density": 0.6742
+          "x": 0.2897,
+          "density": 0.6858
         },
         {
-          "x": 22.6705,
-          "density": 0.6384
+          "x": 0.3091,
+          "density": 0.6609
         },
         {
-          "x": 23.3941,
-          "density": 0.5966
+          "x": 0.3284,
+          "density": 0.6362
         },
         {
-          "x": 24.1177,
-          "density": 0.5519
+          "x": 0.3477,
+          "density": 0.6167
         },
         {
-          "x": 24.8413,
-          "density": 0.5075
+          "x": 0.367,
+          "density": 0.6068
         },
         {
-          "x": 25.5649,
-          "density": 0.4652
+          "x": 0.3863,
+          "density": 0.6085
         },
         {
-          "x": 26.2885,
-          "density": 0.4249
+          "x": 0.4056,
+          "density": 0.6191
         },
         {
-          "x": 27.0121,
-          "density": 0.3854
+          "x": 0.425,
+          "density": 0.6313
         },
         {
-          "x": 27.7356,
-          "density": 0.3452
+          "x": 0.4443,
+          "density": 0.6356
         },
         {
-          "x": 28.4592,
-          "density": 0.3037
+          "x": 0.4636,
+          "density": 0.6245
         },
         {
-          "x": 29.1828,
-          "density": 0.2608
+          "x": 0.4829,
+          "density": 0.5959
         },
         {
-          "x": 29.9064,
-          "density": 0.2172
+          "x": 0.5022,
+          "density": 0.5533
         },
         {
-          "x": 30.63,
-          "density": 0.1739
+          "x": 0.5215,
+          "density": 0.503
+        },
+        {
+          "x": 0.5409,
+          "density": 0.4504
+        },
+        {
+          "x": 0.5602,
+          "density": 0.3987
+        },
+        {
+          "x": 0.5795,
+          "density": 0.3486
+        },
+        {
+          "x": 0.5988,
+          "density": 0.2997
+        },
+        {
+          "x": 0.6181,
+          "density": 0.2516
+        },
+        {
+          "x": 0.6374,
+          "density": 0.2047
+        },
+        {
+          "x": 0.6568,
+          "density": 0.1604
+        },
+        {
+          "x": 0.6761,
+          "density": 0.1206
+        },
+        {
+          "x": 0.6954,
+          "density": 0.0872
+        },
+        {
+          "x": 0.7147,
+          "density": 0.061
+        },
+        {
+          "x": 0.734,
+          "density": 0.0418
+        },
+        {
+          "x": 0.7533,
+          "density": 0.0285
         }
       ]
     },
     {
       "feature": "forecast_precip_evening",
       "label": "rain chances during your evening window",
-      "importance": 0.0629,
+      "importance": 0.0617,
       "current_value": 0.0,
-      "current_percentile": 0.648,
+      "current_percentile": 0.6483,
       "kind": "continuous",
       "stats": {
-        "count": 1071,
-        "mean": 21.8487,
-        "std": 34.7264,
+        "count": 1072,
+        "mean": 21.8284,
+        "std": 34.7166,
         "min": 0.0,
         "p05": 0.0,
         "p25": 0.0,
@@ -2221,351 +2039,169 @@
         },
         {
           "x": 5.1282,
-          "density": 0.8763
+          "density": 0.8761
         },
         {
           "x": 7.6923,
-          "density": 0.7414
+          "density": 0.7411
         },
         {
           "x": 10.2564,
-          "density": 0.5937
+          "density": 0.5933
         },
         {
           "x": 12.8205,
-          "density": 0.4571
+          "density": 0.4566
         },
         {
           "x": 15.3846,
-          "density": 0.346
+          "density": 0.3455
         },
         {
           "x": 17.9487,
-          "density": 0.264
+          "density": 0.2635
         },
         {
           "x": 20.5128,
-          "density": 0.2071
+          "density": 0.2067
         },
         {
           "x": 23.0769,
-          "density": 0.1687
+          "density": 0.1684
         },
         {
           "x": 25.641,
-          "density": 0.1427
+          "density": 0.1425
         },
         {
           "x": 28.2051,
-          "density": 0.1255
+          "density": 0.1252
         },
         {
           "x": 30.7692,
-          "density": 0.1148
+          "density": 0.1146
         },
         {
           "x": 33.3333,
-          "density": 0.1093
+          "density": 0.1091
         },
         {
           "x": 35.8974,
-          "density": 0.1071
+          "density": 0.1069
         },
         {
           "x": 38.4615,
-          "density": 0.1063
+          "density": 0.1061
         },
         {
           "x": 41.0256,
-          "density": 0.1054
+          "density": 0.1052
         },
         {
           "x": 43.5897,
-          "density": 0.104
+          "density": 0.1038
         },
         {
           "x": 46.1538,
-          "density": 0.103
+          "density": 0.1028
         },
         {
           "x": 48.7179,
-          "density": 0.1036
+          "density": 0.1034
         },
         {
           "x": 51.2821,
-          "density": 0.1065
+          "density": 0.1063
         },
         {
           "x": 53.8462,
-          "density": 0.1112
+          "density": 0.111
         },
         {
           "x": 56.4103,
-          "density": 0.1159
+          "density": 0.1157
         },
         {
           "x": 58.9744,
-          "density": 0.1185
+          "density": 0.1183
         },
         {
           "x": 61.5385,
-          "density": 0.1176
+          "density": 0.1174
         },
         {
           "x": 64.1026,
-          "density": 0.1132
+          "density": 0.113
         },
         {
           "x": 66.6667,
-          "density": 0.107
+          "density": 0.1068
         },
         {
           "x": 69.2308,
-          "density": 0.101
+          "density": 0.1008
         },
         {
           "x": 71.7949,
-          "density": 0.097
+          "density": 0.0968
         },
         {
           "x": 74.359,
-          "density": 0.0955
+          "density": 0.0953
         },
         {
           "x": 76.9231,
-          "density": 0.0962
+          "density": 0.096
         },
         {
           "x": 79.4872,
-          "density": 0.0982
+          "density": 0.098
         },
         {
           "x": 82.0513,
-          "density": 0.1012
+          "density": 0.101
         },
         {
           "x": 84.6154,
-          "density": 0.106
+          "density": 0.1057
         },
         {
           "x": 87.1795,
-          "density": 0.1134
+          "density": 0.1132
         },
         {
           "x": 89.7436,
-          "density": 0.1242
+          "density": 0.124
         },
         {
           "x": 92.3077,
-          "density": 0.1374
+          "density": 0.1372
         },
         {
           "x": 94.8718,
-          "density": 0.1503
+          "density": 0.15
         },
         {
           "x": 97.4359,
-          "density": 0.1588
+          "density": 0.1585
         },
         {
           "x": 100.0,
-          "density": 0.1593
-        }
-      ]
-    },
-    {
-      "feature": "forecast_temp_low_vs_seasonal",
-      "label": "how the temp low compares to normal for this time of year",
-      "importance": 0.0615,
-      "current_value": 1.1643,
-      "current_percentile": 0.6256,
-      "kind": "continuous",
-      "stats": {
-        "count": 1071,
-        "mean": 0.3408,
-        "std": 2.7098,
-        "min": -13.1609,
-        "p05": -3.8484,
-        "p25": -1.322,
-        "median": 0.2657,
-        "p75": 2.0023,
-        "p95": 4.6138,
-        "max": 9.8879
-      },
-      "density": [
-        {
-          "x": -6.7723,
-          "density": 0.028
-        },
-        {
-          "x": -6.4119,
-          "density": 0.0337
-        },
-        {
-          "x": -6.0515,
-          "density": 0.0448
-        },
-        {
-          "x": -5.6912,
-          "density": 0.0643
-        },
-        {
-          "x": -5.3308,
-          "density": 0.0918
-        },
-        {
-          "x": -4.9705,
-          "density": 0.1234
-        },
-        {
-          "x": -4.6101,
-          "density": 0.1549
-        },
-        {
-          "x": -4.2497,
-          "density": 0.1878
-        },
-        {
-          "x": -3.8894,
-          "density": 0.2305
-        },
-        {
-          "x": -3.529,
-          "density": 0.2927
-        },
-        {
-          "x": -3.1687,
-          "density": 0.377
-        },
-        {
-          "x": -2.8083,
-          "density": 0.4775
-        },
-        {
-          "x": -2.4479,
-          "density": 0.583
-        },
-        {
-          "x": -2.0876,
-          "density": 0.6835
-        },
-        {
-          "x": -1.7272,
-          "density": 0.7723
-        },
-        {
-          "x": -1.3669,
-          "density": 0.8469
-        },
-        {
-          "x": -1.0065,
-          "density": 0.9075
-        },
-        {
-          "x": -0.6461,
-          "density": 0.9544
-        },
-        {
-          "x": -0.2858,
-          "density": 0.986
-        },
-        {
-          "x": 0.0746,
-          "density": 1.0
-        },
-        {
-          "x": 0.4349,
-          "density": 0.9976
-        },
-        {
-          "x": 0.7953,
-          "density": 0.9826
-        },
-        {
-          "x": 1.1557,
-          "density": 0.955
-        },
-        {
-          "x": 1.516,
-          "density": 0.9087
-        },
-        {
-          "x": 1.8764,
-          "density": 0.8394
-        },
-        {
-          "x": 2.2368,
-          "density": 0.7531
-        },
-        {
-          "x": 2.5971,
-          "density": 0.6629
-        },
-        {
-          "x": 2.9575,
-          "density": 0.5798
-        },
-        {
-          "x": 3.3178,
-          "density": 0.5049
-        },
-        {
-          "x": 3.6782,
-          "density": 0.4329
-        },
-        {
-          "x": 4.0386,
-          "density": 0.3605
-        },
-        {
-          "x": 4.3989,
-          "density": 0.2911
-        },
-        {
-          "x": 4.7593,
-          "density": 0.2307
-        },
-        {
-          "x": 5.1196,
-          "density": 0.1821
-        },
-        {
-          "x": 5.48,
-          "density": 0.1438
-        },
-        {
-          "x": 5.8404,
-          "density": 0.1128
-        },
-        {
-          "x": 6.2007,
-          "density": 0.0872
-        },
-        {
-          "x": 6.5611,
-          "density": 0.0669
-        },
-        {
-          "x": 6.9214,
-          "density": 0.0521
-        },
-        {
-          "x": 7.2818,
-          "density": 0.0426
+          "density": 0.1591
         }
       ]
     },
     {
       "feature": "trained_days_30",
       "label": "your training frequency over the past month",
-      "importance": 0.0605,
+      "importance": 0.0613,
       "current_value": 17.0,
-      "current_percentile": 0.9329,
+      "current_percentile": 0.933,
       "kind": "continuous",
       "stats": {
-        "count": 1088,
-        "mean": 9.4899,
-        "std": 5.9581,
+        "count": 1089,
+        "mean": 9.4968,
+        "std": 5.9597,
         "min": 0.0,
         "p05": 0.0,
         "p25": 5.0,
@@ -2577,11 +2213,11 @@
       "density": [
         {
           "x": 0.0,
-          "density": 0.7467
+          "density": 0.7466
         },
         {
           "x": 0.5128,
-          "density": 0.7186
+          "density": 0.7185
         },
         {
           "x": 1.0256,
@@ -2609,7 +2245,7 @@
         },
         {
           "x": 4.1026,
-          "density": 0.468
+          "density": 0.4681
         },
         {
           "x": 4.6154,
@@ -2657,7 +2293,7 @@
         },
         {
           "x": 10.2564,
-          "density": 0.816
+          "density": 0.8161
         },
         {
           "x": 10.7692,
@@ -2669,221 +2305,403 @@
         },
         {
           "x": 11.7949,
-          "density": 0.7669
+          "density": 0.767
         },
         {
           "x": 12.3077,
-          "density": 0.7796
+          "density": 0.7797
         },
         {
           "x": 12.8205,
-          "density": 0.8049
+          "density": 0.8051
         },
         {
           "x": 13.3333,
-          "density": 0.8404
+          "density": 0.8406
         },
         {
           "x": 13.8462,
-          "density": 0.8815
+          "density": 0.882
         },
         {
           "x": 14.359,
-          "density": 0.9216
+          "density": 0.9225
         },
         {
           "x": 14.8718,
-          "density": 0.9523
+          "density": 0.9538
         },
         {
           "x": 15.3846,
-          "density": 0.9651
+          "density": 0.9673
         },
         {
           "x": 15.8974,
-          "density": 0.9529
+          "density": 0.9559
         },
         {
           "x": 16.4103,
-          "density": 0.9121
+          "density": 0.9156
         },
         {
           "x": 16.9231,
-          "density": 0.8433
+          "density": 0.8471
         },
         {
           "x": 17.4359,
-          "density": 0.7516
+          "density": 0.7553
         },
         {
           "x": 17.9487,
-          "density": 0.6454
+          "density": 0.6486
         },
         {
           "x": 18.4615,
-          "density": 0.5347
+          "density": 0.5372
         },
         {
           "x": 18.9744,
-          "density": 0.428
+          "density": 0.4297
         },
         {
           "x": 19.4872,
-          "density": 0.3314
+          "density": 0.3325
         },
         {
           "x": 20.0,
-          "density": 0.2478
+          "density": 0.2484
+        }
+      ]
+    },
+    {
+      "feature": "forecast_temp_high",
+      "label": "the temp high forecast",
+      "importance": 0.0593,
+      "current_value": 7.6,
+      "current_percentile": 0.1175,
+      "kind": "continuous",
+      "stats": {
+        "count": 1072,
+        "mean": 15.7061,
+        "std": 7.0411,
+        "min": -3.8,
+        "p05": 5.7,
+        "p25": 10.1,
+        "median": 14.85,
+        "p75": 21.025,
+        "p95": 27.89,
+        "max": 34.5
+      },
+      "density": [
+        {
+          "x": 2.413,
+          "density": 0.1351
+        },
+        {
+          "x": 3.1365,
+          "density": 0.188
+        },
+        {
+          "x": 3.86,
+          "density": 0.2562
+        },
+        {
+          "x": 4.5835,
+          "density": 0.34
+        },
+        {
+          "x": 5.3069,
+          "density": 0.4363
+        },
+        {
+          "x": 6.0304,
+          "density": 0.5401
+        },
+        {
+          "x": 6.7539,
+          "density": 0.6454
+        },
+        {
+          "x": 7.4774,
+          "density": 0.7465
+        },
+        {
+          "x": 8.2009,
+          "density": 0.8376
+        },
+        {
+          "x": 8.9244,
+          "density": 0.9127
+        },
+        {
+          "x": 9.6479,
+          "density": 0.9666
+        },
+        {
+          "x": 10.3714,
+          "density": 0.9957
+        },
+        {
+          "x": 11.0948,
+          "density": 1.0
+        },
+        {
+          "x": 11.8183,
+          "density": 0.9824
+        },
+        {
+          "x": 12.5418,
+          "density": 0.9484
+        },
+        {
+          "x": 13.2653,
+          "density": 0.905
+        },
+        {
+          "x": 13.9888,
+          "density": 0.8592
+        },
+        {
+          "x": 14.7123,
+          "density": 0.8172
+        },
+        {
+          "x": 15.4358,
+          "density": 0.7829
+        },
+        {
+          "x": 16.1593,
+          "density": 0.7576
+        },
+        {
+          "x": 16.8827,
+          "density": 0.7405
+        },
+        {
+          "x": 17.6062,
+          "density": 0.7304
+        },
+        {
+          "x": 18.3297,
+          "density": 0.7259
+        },
+        {
+          "x": 19.0532,
+          "density": 0.7247
+        },
+        {
+          "x": 19.7767,
+          "density": 0.7228
+        },
+        {
+          "x": 20.5002,
+          "density": 0.7154
+        },
+        {
+          "x": 21.2237,
+          "density": 0.6989
+        },
+        {
+          "x": 21.9472,
+          "density": 0.6722
+        },
+        {
+          "x": 22.6706,
+          "density": 0.6366
+        },
+        {
+          "x": 23.3941,
+          "density": 0.5948
+        },
+        {
+          "x": 24.1176,
+          "density": 0.5503
+        },
+        {
+          "x": 24.8411,
+          "density": 0.506
+        },
+        {
+          "x": 25.5646,
+          "density": 0.4639
+        },
+        {
+          "x": 26.2881,
+          "density": 0.4237
+        },
+        {
+          "x": 27.0116,
+          "density": 0.3843
+        },
+        {
+          "x": 27.7351,
+          "density": 0.3442
+        },
+        {
+          "x": 28.4585,
+          "density": 0.3028
+        },
+        {
+          "x": 29.182,
+          "density": 0.2601
+        },
+        {
+          "x": 29.9055,
+          "density": 0.2166
+        },
+        {
+          "x": 30.629,
+          "density": 0.1734
         }
       ]
     },
     {
       "feature": "forecast_temp_high_vs_seasonal",
       "label": "how the temp high compares to normal for this time of year",
-      "importance": 0.0596,
-      "current_value": -0.0882,
-      "current_percentile": 0.4613,
+      "importance": 0.059,
+      "current_value": -1.0013,
+      "current_percentile": 0.3638,
       "kind": "continuous",
       "stats": {
-        "count": 1071,
-        "mean": 0.4791,
-        "std": 3.4485,
+        "count": 1072,
+        "mean": 0.4803,
+        "std": 3.4471,
         "min": -11.093,
-        "p05": -4.8986,
-        "p25": -1.7889,
-        "median": 0.2398,
-        "p75": 2.6324,
-        "p95": 6.5097,
+        "p05": -4.8979,
+        "p25": -1.7886,
+        "median": 0.2406,
+        "p75": 2.6271,
+        "p95": 6.5079,
         "max": 14.6618
       },
       "density": [
         {
-          "x": -6.8111,
+          "x": -6.8101,
           "density": 0.0911
         },
         {
-          "x": -6.3986,
-          "density": 0.1242
+          "x": -6.3975,
+          "density": 0.1243
         },
         {
-          "x": -5.986,
-          "density": 0.1607
+          "x": -5.985,
+          "density": 0.1608
         },
         {
-          "x": -5.5734,
-          "density": 0.199
+          "x": -5.5724,
+          "density": 0.1991
         },
         {
-          "x": -5.1608,
-          "density": 0.2398
+          "x": -5.1599,
+          "density": 0.2399
         },
         {
-          "x": -4.7482,
+          "x": -4.7473,
           "density": 0.2863
         },
         {
-          "x": -4.3356,
-          "density": 0.3431
+          "x": -4.3347,
+          "density": 0.3432
         },
         {
-          "x": -3.923,
-          "density": 0.4149
+          "x": -3.9222,
+          "density": 0.415
         },
         {
-          "x": -3.5104,
+          "x": -3.5096,
           "density": 0.5038
         },
         {
-          "x": -3.0978,
-          "density": 0.6075
+          "x": -3.097,
+          "density": 0.6076
         },
         {
-          "x": -2.6852,
-          "density": 0.719
+          "x": -2.6845,
+          "density": 0.7191
         },
         {
-          "x": -2.2726,
-          "density": 0.8268
+          "x": -2.2719,
+          "density": 0.8269
         },
         {
-          "x": -1.86,
-          "density": 0.9167
+          "x": -1.8593,
+          "density": 0.9168
         },
         {
-          "x": -1.4474,
+          "x": -1.4468,
           "density": 0.9759
         },
         {
-          "x": -1.0348,
+          "x": -1.0342,
           "density": 1.0
         },
         {
-          "x": -0.6222,
+          "x": -0.6217,
           "density": 0.9959
         },
         {
-          "x": -0.2096,
-          "density": 0.9766
+          "x": -0.2091,
+          "density": 0.9769
         },
         {
-          "x": 0.203,
-          "density": 0.9524
+          "x": 0.2035,
+          "density": 0.9531
         },
         {
-          "x": 0.6156,
-          "density": 0.9263
+          "x": 0.616,
+          "density": 0.9277
         },
         {
-          "x": 1.0281,
-          "density": 0.8968
+          "x": 1.0286,
+          "density": 0.8993
         },
         {
-          "x": 1.4407,
-          "density": 0.8632
+          "x": 1.4412,
+          "density": 0.8663
         },
         {
-          "x": 1.8533,
-          "density": 0.8254
+          "x": 1.8537,
+          "density": 0.8287
         },
         {
-          "x": 2.2659,
-          "density": 0.7828
+          "x": 2.2663,
+          "density": 0.7856
         },
         {
-          "x": 2.6785,
-          "density": 0.7323
+          "x": 2.6789,
+          "density": 0.7343
         },
         {
-          "x": 3.0911,
-          "density": 0.6708
+          "x": 3.0914,
+          "density": 0.6719
         },
         {
-          "x": 3.5037,
-          "density": 0.5991
+          "x": 3.504,
+          "density": 0.5995
         },
         {
-          "x": 3.9163,
-          "density": 0.5236
+          "x": 3.9165,
+          "density": 0.5237
         },
         {
-          "x": 4.3289,
-          "density": 0.4531
+          "x": 4.3291,
+          "density": 0.453
         },
         {
-          "x": 4.7415,
-          "density": 0.3923
+          "x": 4.7417,
+          "density": 0.3922
         },
         {
-          "x": 5.1541,
-          "density": 0.3402
+          "x": 5.1542,
+          "density": 0.3401
         },
         {
-          "x": 5.5667,
-          "density": 0.2934
+          "x": 5.5668,
+          "density": 0.2933
         },
         {
-          "x": 5.9793,
-          "density": 0.2502
+          "x": 5.9794,
+          "density": 0.2501
         },
         {
           "x": 6.3919,
@@ -2891,14 +2709,14 @@
         },
         {
           "x": 6.8045,
-          "density": 0.1803
+          "density": 0.1802
         },
         {
           "x": 7.2171,
           "density": 0.1562
         },
         {
-          "x": 7.6297,
+          "x": 7.6296,
           "density": 0.1378
         },
         {
@@ -2906,30 +2724,212 @@
           "density": 0.1226
         },
         {
-          "x": 8.4548,
-          "density": 0.1085
+          "x": 8.4547,
+          "density": 0.1084
         },
         {
-          "x": 8.8674,
+          "x": 8.8673,
           "density": 0.0937
         },
         {
-          "x": 9.28,
+          "x": 9.2799,
           "density": 0.0773
+        }
+      ]
+    },
+    {
+      "feature": "forecast_temp_low_vs_seasonal",
+      "label": "how the temp low compares to normal for this time of year",
+      "importance": 0.0589,
+      "current_value": 2.6597,
+      "current_percentile": 0.8181,
+      "kind": "continuous",
+      "stats": {
+        "count": 1072,
+        "mean": 0.3419,
+        "std": 2.7086,
+        "min": -13.1609,
+        "p05": -3.8468,
+        "p25": -1.3212,
+        "median": 0.2669,
+        "p75": 2.0,
+        "p95": 4.6138,
+        "max": 9.8879
+      },
+      "density": [
+        {
+          "x": -6.7715,
+          "density": 0.028
+        },
+        {
+          "x": -6.4112,
+          "density": 0.0337
+        },
+        {
+          "x": -6.0509,
+          "density": 0.0448
+        },
+        {
+          "x": -5.6906,
+          "density": 0.0643
+        },
+        {
+          "x": -5.3303,
+          "density": 0.0919
+        },
+        {
+          "x": -4.97,
+          "density": 0.1234
+        },
+        {
+          "x": -4.6097,
+          "density": 0.1548
+        },
+        {
+          "x": -4.2493,
+          "density": 0.1877
+        },
+        {
+          "x": -3.889,
+          "density": 0.2304
+        },
+        {
+          "x": -3.5287,
+          "density": 0.2926
+        },
+        {
+          "x": -3.1684,
+          "density": 0.377
+        },
+        {
+          "x": -2.8081,
+          "density": 0.4774
+        },
+        {
+          "x": -2.4478,
+          "density": 0.5829
+        },
+        {
+          "x": -2.0874,
+          "density": 0.6834
+        },
+        {
+          "x": -1.7271,
+          "density": 0.7721
+        },
+        {
+          "x": -1.3668,
+          "density": 0.8467
+        },
+        {
+          "x": -1.0065,
+          "density": 0.9072
+        },
+        {
+          "x": -0.6462,
+          "density": 0.9541
+        },
+        {
+          "x": -0.2859,
+          "density": 0.9858
+        },
+        {
+          "x": 0.0745,
+          "density": 1.0
+        },
+        {
+          "x": 0.4348,
+          "density": 0.9981
+        },
+        {
+          "x": 0.7951,
+          "density": 0.9839
+        },
+        {
+          "x": 1.1554,
+          "density": 0.9574
+        },
+        {
+          "x": 1.5157,
+          "density": 0.9119
+        },
+        {
+          "x": 1.876,
+          "density": 0.8427
+        },
+        {
+          "x": 2.2364,
+          "density": 0.7556
+        },
+        {
+          "x": 2.5967,
+          "density": 0.6645
+        },
+        {
+          "x": 2.957,
+          "density": 0.5809
+        },
+        {
+          "x": 3.3173,
+          "density": 0.5056
+        },
+        {
+          "x": 3.6776,
+          "density": 0.4332
+        },
+        {
+          "x": 4.0379,
+          "density": 0.3603
+        },
+        {
+          "x": 4.3983,
+          "density": 0.2906
+        },
+        {
+          "x": 4.7586,
+          "density": 0.2301
+        },
+        {
+          "x": 5.1189,
+          "density": 0.1817
+        },
+        {
+          "x": 5.4792,
+          "density": 0.1437
+        },
+        {
+          "x": 5.8395,
+          "density": 0.1127
+        },
+        {
+          "x": 6.1998,
+          "density": 0.0872
+        },
+        {
+          "x": 6.5601,
+          "density": 0.0669
+        },
+        {
+          "x": 6.9205,
+          "density": 0.0521
+        },
+        {
+          "x": 7.2808,
+          "density": 0.0426
         }
       ]
     },
     {
       "feature": "days_since_last_hard",
       "label": "time since your last hard effort",
-      "importance": 0.0557,
-      "current_value": 3.0,
-      "current_percentile": 0.5039,
+      "importance": 0.0567,
+      "current_value": 4.0,
+      "current_percentile": 0.5792,
       "kind": "continuous",
       "stats": {
-        "count": 895,
-        "mean": 5.8156,
-        "std": 6.8263,
+        "count": 896,
+        "mean": 5.8125,
+        "std": 6.8231,
         "min": 0.0,
         "p05": 0.0,
         "p25": 1.0,
@@ -2941,11 +2941,11 @@
       "density": [
         {
           "x": 0.0,
-          "density": 0.8002
+          "density": 0.7993
         },
         {
           "x": 0.8462,
-          "density": 0.9483
+          "density": 0.9478
         },
         {
           "x": 1.6923,
@@ -2953,111 +2953,111 @@
         },
         {
           "x": 2.5385,
-          "density": 0.9629
+          "density": 0.9633
         },
         {
           "x": 3.3846,
-          "density": 0.8704
+          "density": 0.8709
         },
         {
           "x": 4.2308,
-          "density": 0.7575
+          "density": 0.7578
         },
         {
           "x": 5.0769,
-          "density": 0.6476
+          "density": 0.6475
         },
         {
           "x": 5.9231,
-          "density": 0.5507
+          "density": 0.5502
         },
         {
           "x": 6.7692,
-          "density": 0.4689
+          "density": 0.4681
         },
         {
           "x": 7.6154,
-          "density": 0.4011
+          "density": 0.4003
         },
         {
           "x": 8.4615,
-          "density": 0.3457
+          "density": 0.3449
         },
         {
           "x": 9.3077,
-          "density": 0.3008
+          "density": 0.3001
         },
         {
           "x": 10.1538,
-          "density": 0.2642
+          "density": 0.2636
         },
         {
           "x": 11.0,
-          "density": 0.2332
+          "density": 0.2326
         },
         {
           "x": 11.8462,
-          "density": 0.2058
+          "density": 0.2054
         },
         {
           "x": 12.6923,
-          "density": 0.1813
+          "density": 0.1809
         },
         {
           "x": 13.5385,
-          "density": 0.1597
+          "density": 0.1593
         },
         {
           "x": 14.3846,
-          "density": 0.1415
+          "density": 0.1412
         },
         {
           "x": 15.2308,
-          "density": 0.1266
+          "density": 0.1264
         },
         {
           "x": 16.0769,
-          "density": 0.1144
+          "density": 0.1142
         },
         {
           "x": 16.9231,
-          "density": 0.1035
+          "density": 0.1033
         },
         {
           "x": 17.7692,
-          "density": 0.0929
+          "density": 0.0927
         },
         {
           "x": 18.6154,
-          "density": 0.082
+          "density": 0.0819
         },
         {
           "x": 19.4615,
-          "density": 0.071
+          "density": 0.0708
         },
         {
           "x": 20.3077,
-          "density": 0.0603
+          "density": 0.0602
         },
         {
           "x": 21.1538,
-          "density": 0.0509
+          "density": 0.0507
         },
         {
           "x": 22.0,
-          "density": 0.0433
+          "density": 0.0432
         },
         {
           "x": 22.8462,
-          "density": 0.0377
+          "density": 0.0376
         },
         {
           "x": 23.6923,
-          "density": 0.0338
+          "density": 0.0337
         },
         {
           "x": 24.5385,
-          "density": 0.0308
+          "density": 0.0307
         },
         {
           "x": 25.3846,
@@ -3073,19 +3073,19 @@
         },
         {
           "x": 27.9231,
-          "density": 0.0232
+          "density": 0.0231
         },
         {
           "x": 28.7692,
-          "density": 0.0226
+          "density": 0.0225
         },
         {
           "x": 29.6154,
-          "density": 0.0223
+          "density": 0.0222
         },
         {
           "x": 30.4615,
-          "density": 0.0222
+          "density": 0.0221
         },
         {
           "x": 31.3077,
@@ -3093,207 +3093,25 @@
         },
         {
           "x": 32.1538,
-          "density": 0.0218
+          "density": 0.0217
         },
         {
           "x": 33.0,
-          "density": 0.0212
-        }
-      ]
-    },
-    {
-      "feature": "acute_load_7",
-      "label": "recent training load in your legs",
-      "importance": 0.0519,
-      "current_value": 32.9329,
-      "current_percentile": 0.7436,
-      "kind": "continuous",
-      "stats": {
-        "count": 1088,
-        "mean": 22.9966,
-        "std": 21.9228,
-        "min": 0.0,
-        "p05": 0.0,
-        "p25": 5.8164,
-        "median": 18.5212,
-        "p75": 33.4485,
-        "p95": 65.8486,
-        "max": 144.7335
-      },
-      "density": [
-        {
-          "x": 0.0,
-          "density": 0.8951
-        },
-        {
-          "x": 2.4011,
-          "density": 0.9848
-        },
-        {
-          "x": 4.8022,
-          "density": 1.0
-        },
-        {
-          "x": 7.2033,
-          "density": 0.975
-        },
-        {
-          "x": 9.6044,
-          "density": 0.9452
-        },
-        {
-          "x": 12.0055,
-          "density": 0.9266
-        },
-        {
-          "x": 14.4066,
-          "density": 0.9158
-        },
-        {
-          "x": 16.8077,
-          "density": 0.9015
-        },
-        {
-          "x": 19.2087,
-          "density": 0.8755
-        },
-        {
-          "x": 21.6098,
-          "density": 0.8364
-        },
-        {
-          "x": 24.0109,
-          "density": 0.788
-        },
-        {
-          "x": 26.412,
-          "density": 0.7355
-        },
-        {
-          "x": 28.8131,
-          "density": 0.6818
-        },
-        {
-          "x": 31.2142,
-          "density": 0.6271
-        },
-        {
-          "x": 33.6153,
-          "density": 0.5703
-        },
-        {
-          "x": 36.0164,
-          "density": 0.5112
-        },
-        {
-          "x": 38.4175,
-          "density": 0.4513
-        },
-        {
-          "x": 40.8186,
-          "density": 0.3936
-        },
-        {
-          "x": 43.2197,
-          "density": 0.3424
-        },
-        {
-          "x": 45.6208,
-          "density": 0.3014
-        },
-        {
-          "x": 48.0219,
-          "density": 0.2719
-        },
-        {
-          "x": 50.423,
-          "density": 0.2521
-        },
-        {
-          "x": 52.824,
-          "density": 0.2371
-        },
-        {
-          "x": 55.2251,
-          "density": 0.2218
-        },
-        {
-          "x": 57.6262,
-          "density": 0.2034
-        },
-        {
-          "x": 60.0273,
-          "density": 0.182
-        },
-        {
-          "x": 62.4284,
-          "density": 0.1603
-        },
-        {
-          "x": 64.8295,
-          "density": 0.1407
-        },
-        {
-          "x": 67.2306,
-          "density": 0.1243
-        },
-        {
-          "x": 69.6317,
-          "density": 0.1103
-        },
-        {
-          "x": 72.0328,
-          "density": 0.0977
-        },
-        {
-          "x": 74.4339,
-          "density": 0.0858
-        },
-        {
-          "x": 76.835,
-          "density": 0.0742
-        },
-        {
-          "x": 79.2361,
-          "density": 0.0633
-        },
-        {
-          "x": 81.6372,
-          "density": 0.0536
-        },
-        {
-          "x": 84.0383,
-          "density": 0.0456
-        },
-        {
-          "x": 86.4393,
-          "density": 0.0397
-        },
-        {
-          "x": 88.8404,
-          "density": 0.0355
-        },
-        {
-          "x": 91.2415,
-          "density": 0.0325
-        },
-        {
-          "x": 93.6426,
-          "density": 0.0298
+          "density": 0.0211
         }
       ]
     },
     {
       "feature": "streak_length",
       "label": "your current streak momentum",
-      "importance": 0.0502,
-      "current_value": 2.0,
-      "current_percentile": 0.9265,
+      "importance": 0.054,
+      "current_value": 3.0,
+      "current_percentile": 0.9587,
       "kind": "continuous",
       "stats": {
-        "count": 1088,
-        "mean": 0.625,
-        "std": 1.2242,
+        "count": 1089,
+        "mean": 0.6263,
+        "std": 1.2243,
         "min": 0.0,
         "p05": 0.0,
         "p25": 0.0,
@@ -3313,11 +3131,11 @@
         },
         {
           "x": 0.3077,
-          "density": 0.6555
+          "density": 0.6554
         },
         {
           "x": 0.4615,
-          "density": 0.4193
+          "density": 0.4192
         },
         {
           "x": 0.6154,
@@ -3337,43 +3155,43 @@
         },
         {
           "x": 1.2308,
-          "density": 0.2134
+          "density": 0.2135
         },
         {
           "x": 1.3846,
-          "density": 0.1466
+          "density": 0.1468
         },
         {
           "x": 1.5385,
-          "density": 0.101
+          "density": 0.1015
         },
         {
           "x": 1.6923,
-          "density": 0.0893
+          "density": 0.0902
         },
         {
           "x": 1.8462,
-          "density": 0.0977
+          "density": 0.0989
         },
         {
           "x": 2.0,
-          "density": 0.1028
+          "density": 0.1041
         },
         {
           "x": 2.1538,
-          "density": 0.0913
+          "density": 0.0925
         },
         {
           "x": 2.3077,
-          "density": 0.068
+          "density": 0.0688
         },
         {
           "x": 2.4615,
-          "density": 0.0472
+          "density": 0.0476
         },
         {
           "x": 2.6154,
-          "density": 0.039
+          "density": 0.0392
         },
         {
           "x": 2.7692,
@@ -3466,6 +3284,188 @@
       ]
     },
     {
+      "feature": "acute_load_7",
+      "label": "recent training load in your legs",
+      "importance": 0.0517,
+      "current_value": 31.9497,
+      "current_percentile": 0.7309,
+      "kind": "continuous",
+      "stats": {
+        "count": 1089,
+        "mean": 23.0057,
+        "std": 21.9148,
+        "min": 0.0,
+        "p05": 0.0,
+        "p25": 5.8554,
+        "median": 18.5365,
+        "p75": 33.4199,
+        "p95": 65.8469,
+        "max": 144.7335
+      },
+      "density": [
+        {
+          "x": 0.0,
+          "density": 0.8952
+        },
+        {
+          "x": 2.4007,
+          "density": 0.9849
+        },
+        {
+          "x": 4.8015,
+          "density": 1.0
+        },
+        {
+          "x": 7.2022,
+          "density": 0.9749
+        },
+        {
+          "x": 9.603,
+          "density": 0.9451
+        },
+        {
+          "x": 12.0037,
+          "density": 0.9265
+        },
+        {
+          "x": 14.4045,
+          "density": 0.9157
+        },
+        {
+          "x": 16.8052,
+          "density": 0.9015
+        },
+        {
+          "x": 19.206,
+          "density": 0.8757
+        },
+        {
+          "x": 21.6067,
+          "density": 0.8368
+        },
+        {
+          "x": 24.0075,
+          "density": 0.7889
+        },
+        {
+          "x": 26.4082,
+          "density": 0.737
+        },
+        {
+          "x": 28.809,
+          "density": 0.6841
+        },
+        {
+          "x": 31.2097,
+          "density": 0.6299
+        },
+        {
+          "x": 33.6105,
+          "density": 0.5733
+        },
+        {
+          "x": 36.0112,
+          "density": 0.5138
+        },
+        {
+          "x": 38.412,
+          "density": 0.4532
+        },
+        {
+          "x": 40.8127,
+          "density": 0.3949
+        },
+        {
+          "x": 43.2135,
+          "density": 0.3431
+        },
+        {
+          "x": 45.6142,
+          "density": 0.3016
+        },
+        {
+          "x": 48.015,
+          "density": 0.272
+        },
+        {
+          "x": 50.4157,
+          "density": 0.2521
+        },
+        {
+          "x": 52.8165,
+          "density": 0.2371
+        },
+        {
+          "x": 55.2172,
+          "density": 0.2219
+        },
+        {
+          "x": 57.618,
+          "density": 0.2034
+        },
+        {
+          "x": 60.0187,
+          "density": 0.182
+        },
+        {
+          "x": 62.4195,
+          "density": 0.1603
+        },
+        {
+          "x": 64.8202,
+          "density": 0.1408
+        },
+        {
+          "x": 67.221,
+          "density": 0.1243
+        },
+        {
+          "x": 69.6217,
+          "density": 0.1103
+        },
+        {
+          "x": 72.0225,
+          "density": 0.0977
+        },
+        {
+          "x": 74.4232,
+          "density": 0.0858
+        },
+        {
+          "x": 76.824,
+          "density": 0.0742
+        },
+        {
+          "x": 79.2247,
+          "density": 0.0633
+        },
+        {
+          "x": 81.6255,
+          "density": 0.0536
+        },
+        {
+          "x": 84.0262,
+          "density": 0.0456
+        },
+        {
+          "x": 86.427,
+          "density": 0.0397
+        },
+        {
+          "x": 88.8277,
+          "density": 0.0355
+        },
+        {
+          "x": 91.2285,
+          "density": 0.0325
+        },
+        {
+          "x": 93.6292,
+          "density": 0.0298
+        }
+      ]
+    },
+    {
       "feature": "trained_days_2",
       "label": "how much you've trained the past 2 days",
       "importance": 0.0496,
@@ -3473,9 +3473,9 @@
       "current_percentile": 1.0,
       "kind": "continuous",
       "stats": {
-        "count": 1088,
-        "mean": 0.6461,
-        "std": 0.7157,
+        "count": 1089,
+        "mean": 0.6474,
+        "std": 0.7165,
         "min": 0.0,
         "p05": 0.0,
         "p25": 0.0,
@@ -3491,75 +3491,75 @@
         },
         {
           "x": 0.0513,
-          "density": 0.9632
+          "density": 0.9633
         },
         {
           "x": 0.1026,
-          "density": 0.8609
+          "density": 0.8611
         },
         {
           "x": 0.1538,
-          "density": 0.7139
+          "density": 0.7144
         },
         {
           "x": 0.2051,
-          "density": 0.5493
+          "density": 0.55
         },
         {
           "x": 0.2564,
-          "density": 0.3923
+          "density": 0.3931
         },
         {
           "x": 0.3077,
-          "density": 0.2605
+          "density": 0.2612
         },
         {
           "x": 0.359,
-          "density": 0.1617
+          "density": 0.1623
         },
         {
           "x": 0.4103,
-          "density": 0.0962
+          "density": 0.0966
         },
         {
           "x": 0.4615,
-          "density": 0.0599
+          "density": 0.0603
         },
         {
           "x": 0.5128,
-          "density": 0.0486
+          "density": 0.0489
         },
         {
           "x": 0.5641,
-          "density": 0.0597
+          "density": 0.0601
         },
         {
           "x": 0.6154,
-          "density": 0.0937
+          "density": 0.0941
         },
         {
           "x": 0.6667,
-          "density": 0.1524
+          "density": 0.1529
         },
         {
           "x": 0.7179,
-          "density": 0.2367
+          "density": 0.2372
         },
         {
           "x": 0.7692,
-          "density": 0.3435
+          "density": 0.344
         },
         {
           "x": 0.8205,
-          "density": 0.4632
+          "density": 0.4637
         },
         {
           "x": 0.8718,
-          "density": 0.5799
+          "density": 0.5802
         },
         {
           "x": 0.9231,
-          "density": 0.6736
+          "density": 0.6737
         },
         {
           "x": 0.9744,
@@ -3571,93 +3571,93 @@
         },
         {
           "x": 1.0769,
-          "density": 0.6736
+          "density": 0.6737
         },
         {
           "x": 1.1282,
-          "density": 0.5799
+          "density": 0.5802
         },
         {
           "x": 1.1795,
-          "density": 0.4632
+          "density": 0.4636
         },
         {
           "x": 1.2308,
-          "density": 0.3433
+          "density": 0.3438
         },
         {
           "x": 1.2821,
-          "density": 0.2362
+          "density": 0.2367
         },
         {
           "x": 1.3333,
-          "density": 0.1511
+          "density": 0.1516
         },
         {
           "x": 1.3846,
-          "density": 0.0904
+          "density": 0.0908
         },
         {
           "x": 1.4359,
-          "density": 0.052
+          "density": 0.0523
         },
         {
           "x": 1.4872,
-          "density": 0.0317
+          "density": 0.032
         },
         {
           "x": 1.5385,
-          "density": 0.0255
+          "density": 0.0258
         },
         {
           "x": 1.5897,
-          "density": 0.0312
+          "density": 0.0315
         },
         {
           "x": 1.641,
-          "density": 0.0477
+          "density": 0.0482
         },
         {
           "x": 1.6923,
-          "density": 0.075
+          "density": 0.0757
         },
         {
           "x": 1.7436,
-          "density": 0.1123
+          "density": 0.1132
         },
         {
           "x": 1.7949,
-          "density": 0.157
+          "density": 0.1582
         },
         {
           "x": 1.8462,
-          "density": 0.204
+          "density": 0.2054
         },
         {
           "x": 1.8974,
-          "density": 0.246
+          "density": 0.2476
         },
         {
           "x": 1.9487,
-          "density": 0.2752
+          "density": 0.277
         },
         {
           "x": 2.0,
-          "density": 0.2857
+          "density": 0.2876
         }
       ]
     },
     {
       "feature": "days_since_last_long_ride",
       "label": "time since your last really long session",
-      "importance": 0.0466,
-      "current_value": 3.0,
-      "current_percentile": 0.3714,
+      "importance": 0.0464,
+      "current_value": 4.0,
+      "current_percentile": 0.4361,
       "kind": "continuous",
       "stats": {
-        "count": 875,
-        "mean": 8.0971,
-        "std": 8.0112,
+        "count": 876,
+        "mean": 8.0913,
+        "std": 8.0085,
         "min": 0.0,
         "p05": 0.0,
         "p25": 2.0,
@@ -3669,15 +3669,15 @@
       "density": [
         {
           "x": 0.0,
-          "density": 0.7799
+          "density": 0.7788
         },
         {
           "x": 0.8718,
-          "density": 0.9202
+          "density": 0.9195
         },
         {
           "x": 1.7436,
-          "density": 0.9935
+          "density": 0.9932
         },
         {
           "x": 2.6154,
@@ -3689,394 +3689,386 @@
         },
         {
           "x": 4.359,
-          "density": 0.8892
+          "density": 0.8889
         },
         {
           "x": 5.2308,
-          "density": 0.8136
+          "density": 0.8128
         },
         {
           "x": 6.1026,
-          "density": 0.7411
+          "density": 0.7399
         },
         {
           "x": 6.9744,
-          "density": 0.6752
+          "density": 0.6737
         },
         {
           "x": 7.8462,
-          "density": 0.6159
+          "density": 0.6143
         },
         {
           "x": 8.7179,
-          "density": 0.562
+          "density": 0.5604
         },
         {
           "x": 9.5897,
-          "density": 0.513
+          "density": 0.5115
         },
         {
           "x": 10.4615,
-          "density": 0.4687
+          "density": 0.4673
         },
         {
           "x": 11.3333,
-          "density": 0.4292
+          "density": 0.4279
         },
         {
           "x": 12.2051,
-          "density": 0.3941
+          "density": 0.3929
         },
         {
           "x": 13.0769,
-          "density": 0.3621
+          "density": 0.361
         },
         {
           "x": 13.9487,
-          "density": 0.332
+          "density": 0.331
         },
         {
           "x": 14.8205,
-          "density": 0.3029
+          "density": 0.302
         },
         {
           "x": 15.6923,
-          "density": 0.2747
+          "density": 0.2739
         },
         {
           "x": 16.5641,
-          "density": 0.248
+          "density": 0.2472
         },
         {
           "x": 17.4359,
-          "density": 0.2238
+          "density": 0.2231
         },
         {
           "x": 18.3077,
-          "density": 0.203
+          "density": 0.2023
         },
         {
           "x": 19.1795,
-          "density": 0.1859
+          "density": 0.1853
         },
         {
           "x": 20.0513,
-          "density": 0.172
+          "density": 0.1715
         },
         {
           "x": 20.9231,
-          "density": 0.1606
+          "density": 0.1601
         },
         {
           "x": 21.7949,
-          "density": 0.1503
+          "density": 0.1499
         },
         {
           "x": 22.6667,
-          "density": 0.1404
+          "density": 0.1399
         },
         {
           "x": 23.5385,
-          "density": 0.1298
+          "density": 0.1294
         },
         {
           "x": 24.4103,
-          "density": 0.1184
+          "density": 0.118
         },
         {
           "x": 25.2821,
-          "density": 0.106
+          "density": 0.1057
         },
         {
           "x": 26.1538,
-          "density": 0.0932
+          "density": 0.0929
         },
         {
           "x": 27.0256,
-          "density": 0.0808
+          "density": 0.0806
         },
         {
           "x": 27.8974,
-          "density": 0.0697
+          "density": 0.0694
         },
         {
           "x": 28.7692,
-          "density": 0.0603
+          "density": 0.0601
         },
         {
           "x": 29.641,
-          "density": 0.0526
+          "density": 0.0525
         },
         {
           "x": 30.5128,
-          "density": 0.0464
+          "density": 0.0462
         },
         {
           "x": 31.3846,
-          "density": 0.041
+          "density": 0.0409
         },
         {
           "x": 32.2564,
-          "density": 0.0362
+          "density": 0.0361
         },
         {
           "x": 33.1282,
-          "density": 0.0317
+          "density": 0.0316
         },
         {
           "x": 34.0,
-          "density": 0.0275
+          "density": 0.0274
         }
       ]
     }
   ],
   "model_metrics": {
     "classifier": {
-      "n_train": 723,
+      "n_train": 724,
       "n_holdout": 365,
-      "holdout_start": "2025-12-01",
-      "holdout_end": "2026-11-30",
-      "positive_rate": 0.4247,
-      "accuracy": 0.6219,
-      "baseline_accuracy": 0.5753,
-      "auc": 0.6447,
+      "holdout_start": "2025-12-02",
+      "holdout_end": "2026-12-01",
+      "positive_rate": 0.4274,
+      "accuracy": 0.6192,
+      "baseline_accuracy": 0.5726,
+      "auc": 0.6411,
       "precision": 0.7297,
-      "recall": 0.1742,
-      "f1": 0.2812,
-      "log_loss": 0.6622,
-      "brier": 0.2353,
+      "recall": 0.1731,
+      "f1": 0.2798,
+      "log_loss": 0.667,
+      "brier": 0.2374,
       "roc_curve": [
         {
           "fpr": 0.0,
           "tpr": 0.0
         },
         {
-          "fpr": 0.0095,
-          "tpr": 0.0774
+          "fpr": 0.0096,
+          "tpr": 0.0705
         },
         {
-          "fpr": 0.0143,
-          "tpr": 0.1161
+          "fpr": 0.0144,
+          "tpr": 0.109
         },
         {
-          "fpr": 0.0238,
-          "tpr": 0.1226
+          "fpr": 0.0239,
+          "tpr": 0.1154
         },
         {
-          "fpr": 0.0333,
-          "tpr": 0.1677
+          "fpr": 0.0287,
+          "tpr": 0.1474
         },
         {
-          "fpr": 0.0476,
-          "tpr": 0.1742
+          "fpr": 0.0383,
+          "tpr": 0.1538
         },
         {
-          "fpr": 0.0714,
-          "tpr": 0.1935
+          "fpr": 0.0478,
+          "tpr": 0.1731
         },
         {
-          "fpr": 0.081,
-          "tpr": 0.2065
+          "fpr": 0.0622,
+          "tpr": 0.1795
         },
         {
-          "fpr": 0.0905,
-          "tpr": 0.2258
+          "fpr": 0.067,
+          "tpr": 0.1923
         },
         {
-          "fpr": 0.1048,
-          "tpr": 0.2452
+          "fpr": 0.0909,
+          "tpr": 0.2051
         },
         {
-          "fpr": 0.1095,
-          "tpr": 0.2774
+          "fpr": 0.0957,
+          "tpr": 0.2179
         },
         {
-          "fpr": 0.1333,
-          "tpr": 0.2839
+          "fpr": 0.1053,
+          "tpr": 0.2244
         },
         {
-          "fpr": 0.1571,
-          "tpr": 0.2968
+          "fpr": 0.11,
+          "tpr": 0.2564
         },
         {
-          "fpr": 0.1905,
-          "tpr": 0.3032
+          "fpr": 0.134,
+          "tpr": 0.2628
         },
         {
-          "fpr": 0.2,
-          "tpr": 0.3419
+          "fpr": 0.1483,
+          "tpr": 0.2821
         },
         {
-          "fpr": 0.2286,
-          "tpr": 0.3548
+          "fpr": 0.1675,
+          "tpr": 0.2949
         },
         {
-          "fpr": 0.2429,
-          "tpr": 0.3742
+          "fpr": 0.177,
+          "tpr": 0.3141
         },
         {
-          "fpr": 0.2714,
-          "tpr": 0.3806
+          "fpr": 0.201,
+          "tpr": 0.3205
         },
         {
-          "fpr": 0.2762,
-          "tpr": 0.4
+          "fpr": 0.2153,
+          "tpr": 0.359
         },
         {
-          "fpr": 0.2857,
-          "tpr": 0.4065
+          "fpr": 0.2297,
+          "tpr": 0.3654
         },
         {
-          "fpr": 0.2952,
-          "tpr": 0.4323
+          "fpr": 0.2536,
+          "tpr": 0.391
         },
         {
-          "fpr": 0.319,
-          "tpr": 0.4387
+          "fpr": 0.2919,
+          "tpr": 0.4038
         },
         {
-          "fpr": 0.3238,
-          "tpr": 0.4581
+          "fpr": 0.3014,
+          "tpr": 0.4295
         },
         {
-          "fpr": 0.3429,
-          "tpr": 0.471
+          "fpr": 0.3158,
+          "tpr": 0.4487
         },
         {
-          "fpr": 0.3524,
-          "tpr": 0.4839
+          "fpr": 0.3206,
+          "tpr": 0.4615
         },
         {
-          "fpr": 0.3714,
-          "tpr": 0.4903
+          "fpr": 0.3493,
+          "tpr": 0.4744
         },
         {
-          "fpr": 0.3762,
-          "tpr": 0.5032
+          "fpr": 0.3636,
+          "tpr": 0.4872
         },
         {
-          "fpr": 0.3905,
-          "tpr": 0.5097
+          "fpr": 0.3732,
+          "tpr": 0.4936
         },
         {
-          "fpr": 0.4,
-          "tpr": 0.5355
+          "fpr": 0.3876,
+          "tpr": 0.5064
         },
         {
-          "fpr": 0.4238,
-          "tpr": 0.5548
+          "fpr": 0.4019,
+          "tpr": 0.5128
         },
         {
-          "fpr": 0.4333,
-          "tpr": 0.5742
+          "fpr": 0.4115,
+          "tpr": 0.5385
         },
         {
-          "fpr": 0.4476,
-          "tpr": 0.5871
+          "fpr": 0.4211,
+          "tpr": 0.5449
         },
         {
-          "fpr": 0.4571,
-          "tpr": 0.6
+          "fpr": 0.4354,
+          "tpr": 0.5641
         },
         {
-          "fpr": 0.4714,
-          "tpr": 0.6129
+          "fpr": 0.4498,
+          "tpr": 0.5705
         },
         {
-          "fpr": 0.4762,
-          "tpr": 0.6323
+          "fpr": 0.4641,
+          "tpr": 0.6026
         },
         {
-          "fpr": 0.4857,
-          "tpr": 0.6452
+          "fpr": 0.4833,
+          "tpr": 0.609
         },
         {
-          "fpr": 0.5,
-          "tpr": 0.6645
+          "fpr": 0.488,
+          "tpr": 0.641
         },
         {
-          "fpr": 0.5095,
-          "tpr": 0.6903
+          "fpr": 0.4976,
+          "tpr": 0.6859
         },
         {
-          "fpr": 0.5143,
-          "tpr": 0.729
+          "fpr": 0.512,
+          "tpr": 0.7051
         },
         {
-          "fpr": 0.5286,
-          "tpr": 0.7355
+          "fpr": 0.5215,
+          "tpr": 0.7308
         },
         {
-          "fpr": 0.5333,
-          "tpr": 0.7613
+          "fpr": 0.5263,
+          "tpr": 0.7628
         },
         {
-          "fpr": 0.5429,
-          "tpr": 0.7806
+          "fpr": 0.5646,
+          "tpr": 0.7821
         },
         {
-          "fpr": 0.581,
-          "tpr": 0.7935
+          "fpr": 0.5837,
+          "tpr": 0.8077
         },
         {
-          "fpr": 0.5952,
-          "tpr": 0.8
+          "fpr": 0.622,
+          "tpr": 0.8333
         },
         {
-          "fpr": 0.6,
-          "tpr": 0.8258
+          "fpr": 0.6268,
+          "tpr": 0.8526
         },
         {
-          "fpr": 0.6095,
-          "tpr": 0.8387
+          "fpr": 0.6364,
+          "tpr": 0.859
         },
         {
-          "fpr": 0.6143,
-          "tpr": 0.8516
+          "fpr": 0.6651,
+          "tpr": 0.8782
         },
         {
-          "fpr": 0.6476,
-          "tpr": 0.8581
+          "fpr": 0.6938,
+          "tpr": 0.8974
         },
         {
-          "fpr": 0.6619,
-          "tpr": 0.8774
+          "fpr": 0.7033,
+          "tpr": 0.9167
         },
         {
-          "fpr": 0.681,
-          "tpr": 0.8968
+          "fpr": 0.7321,
+          "tpr": 0.9231
         },
         {
-          "fpr": 0.6952,
-          "tpr": 0.9097
+          "fpr": 0.7512,
+          "tpr": 0.9359
         },
         {
-          "fpr": 0.7333,
-          "tpr": 0.9161
+          "fpr": 0.823,
+          "tpr": 0.9551
         },
         {
-          "fpr": 0.7476,
-          "tpr": 0.9355
+          "fpr": 0.8278,
+          "tpr": 0.9679
         },
         {
-          "fpr": 0.7667,
-          "tpr": 0.9484
+          "fpr": 0.8708,
+          "tpr": 0.9744
         },
         {
-          "fpr": 0.8,
-          "tpr": 0.9613
+          "fpr": 0.89,
+          "tpr": 0.9872
         },
         {
-          "fpr": 0.8619,
-          "tpr": 0.9677
-        },
-        {
-          "fpr": 0.8952,
-          "tpr": 0.9871
-        },
-        {
-          "fpr": 0.919,
-          "tpr": 0.9935
+          "fpr": 0.9187,
+          "tpr": 0.9936
         },
         {
           "fpr": 1.0,
@@ -4085,22 +4077,22 @@
       ],
       "calibration": [
         {
-          "mean_predicted": 0.153,
-          "observed_rate": 0.1818,
-          "n": 77
+          "mean_predicted": 0.1522,
+          "observed_rate": 0.1975,
+          "n": 81
         },
         {
-          "mean_predicted": 0.3097,
-          "observed_rate": 0.4526,
-          "n": 190
+          "mean_predicted": 0.3085,
+          "observed_rate": 0.459,
+          "n": 183
         },
         {
-          "mean_predicted": 0.4756,
-          "observed_rate": 0.5114,
-          "n": 88
+          "mean_predicted": 0.4734,
+          "observed_rate": 0.5055,
+          "n": 91
         },
         {
-          "mean_predicted": 0.6562,
+          "mean_predicted": 0.655,
           "observed_rate": 1.0,
           "n": 10
         }
@@ -4108,9 +4100,9 @@
     },
     "regressor": {
       "n_train": 198,
-      "n_holdout": 155,
-      "mae": 29.9517,
-      "baseline_mae": 33.9968
+      "n_holdout": 156,
+      "mae": 29.8813,
+      "baseline_mae": 33.9808
     }
   },
   "impact_tracking": {
@@ -4179,9 +4171,9 @@
         "direction": "false_positive",
         "baseline_n": 18,
         "baseline_rate": 0.0,
-        "live_n": 14,
-        "live_rate": 0.2857142857142857,
-        "p_value": 0.0278364849833148,
+        "live_n": 15,
+        "live_rate": 0.26666666666666666,
+        "p_value": 0.033357771260997066,
         "significant": true
       }
     ],
@@ -4534,6 +4526,11 @@
             "date": "2026-11-27",
             "n": 14,
             "rate": 0.2857142857142857
+          },
+          {
+            "date": "2026-12-02",
+            "n": 15,
+            "rate": 0.26666666666666666
           }
         ]
       }
